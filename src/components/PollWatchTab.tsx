@@ -2,7 +2,7 @@
 
 import { Activity, ExternalLink, Radio, RefreshCw, Send } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { registryUrl, snapshotPolls, trendSeries, webhookSpec, type PollWatch } from "@/data/pollWatch";
+import { registryUrl, snapshotPolls, trendSeries, webhookSpec, type NationalPartyPoll, type PollWatch } from "@/data/pollWatch";
 
 type Channel = (typeof webhookSpec.channels)[number];
 type Preview = { label: string; title: string; summary: string; url: string };
@@ -24,6 +24,48 @@ function Trend({ series, index }: { series: typeof trendSeries[number]; index: n
     <div className="chips">{series.points.map((point, i) => <button key={point.date} type="button" className="chip" aria-pressed={active === i} onClick={() => setActive(i)}>{point.date}</button>)}</div>
     <p role="status">{series.points[active].support}% · <a href={series.points[active].url} target="_blank" rel="noreferrer">한국갤럽 교차표</a></p>
   </figure>;
+}
+
+function PartySupportTrend({ polls, updatedAt }: { polls: NationalPartyPoll[]; updatedAt: string }) {
+  const [party, setParty] = useState("더불어민주당");
+  const partyOptions = [...new Set(polls.flatMap(poll => Object.keys(poll.partySupport)))];
+  const points = polls.filter(poll => poll.surveyDate && typeof poll.partySupport[party] === "number").slice(-24);
+  const timestamps = points.map(poll => Date.parse(`${poll.surveyDate}T12:00:00Z`));
+  const minTime = timestamps[0] ?? 0;
+  const maxTime = timestamps.at(-1) ?? 1;
+  const coords = points.map((poll, index) => {
+    const x = maxTime === minTime ? 46 + index * (268 / Math.max(1, points.length - 1)) :
+      46 + ((timestamps[index] - minTime) / (maxTime - minTime)) * 268;
+    return [x, 120 - Math.min(60, poll.partySupport[party]) * 1.7];
+  });
+  const checked = new Intl.DateTimeFormat("ko-KR", { dateStyle: "short", timeStyle: "short", timeZone: "Asia/Seoul" }).format(new Date(updatedAt));
+  return <section className="panel result-panel party-support" aria-labelledby="party-support-title">
+    <div className="result-panel-title"><Activity size={20} /><h2 id="party-support-title">정당 지지율 추이</h2></div>
+    <p className="section-description">중앙선거여론조사심의위원회가 주간 공개하는 전국 조사 누적 자료예요. 각 점은 개별 조사 결과예요.</p>
+    <label className="select-label" htmlFor="party-support-select">정당</label>
+    <select id="party-support-select" value={party} onChange={event => setParty(event.target.value)}>
+      {partyOptions.map(option => <option value={option} key={option}>{option}</option>)}
+    </select>
+    {points.length ? <>
+      <figure className="trend">
+        <figcaption>{party} · 최근 {points.length}건</figcaption>
+        <svg viewBox="0 0 356 135" role="img" aria-label={`${party} 지지율. ${points.map(poll => `${poll.surveyDateLabel} ${poll.partySupport[party]}퍼센트`).join(", ")}`}>
+          {[0, 30, 60].map(grid => <g key={grid}><text x="3" y={124 - grid * 1.7} fontSize="12">{grid}%</text><line x1="42" x2="320" y1={120 - grid * 1.7} y2={120 - grid * 1.7} stroke="currentColor" opacity=".15" /></g>)}
+          <polyline fill="none" stroke="currentColor" strokeWidth="2.5" opacity=".75" points={coords.map(point => point.join(",")).join(" ")} />
+          {coords.map(([x, y], index) => <circle key={points[index].id} cx={x} cy={y} r="4" fill="currentColor"
+            data-tooltip={`${points[index].surveyDateLabel} · ${points[index].pollster} · ${points[index].partySupport[party]}%`} />)}
+        </svg>
+      </figure>
+      <div className="table-responsive"><table className="table table-sm poll-history">
+        <thead><tr><th scope="col">조사일</th><th scope="col">조사기관 · 방법</th><th scope="col" className="text-end">지지율</th><th scope="col">표본</th></tr></thead>
+        <tbody>{points.slice(-8).reverse().map(poll => <tr key={poll.id}>
+          <td>{poll.surveyDateLabel}</td><td><a href={poll.sourceUrl} target="_blank" rel="noreferrer">{poll.pollster}</a><br /><small>{poll.method}</small></td>
+          <td className="text-end">{poll.partySupport[party]}%</td><td>{poll.sampleSize?.toLocaleString("ko-KR") ?? "—"}명</td>
+        </tr>)}</tbody>
+      </table></div>
+    </> : <p className="empty">선택한 정당의 누적 조사 자료가 아직 없어요.</p>}
+    <p className="fine">{checked} 수집 자료 · 중앙여심위는 조사 결과를 사전 검증하지 않는다고 안내해요. 조사기관과 방식에 따라 결과가 달라질 수 있어 조사 간 평균을 계산하지 않아요. <a href="https://www.nesdc.go.kr/portal/bbs/B0000025/list.do?menuNo=200500" target="_blank" rel="noreferrer">주간 원자료</a></p>
+  </section>;
 }
 
 export function PollWatchTab() {
@@ -110,6 +152,7 @@ export function PollWatchTab() {
         <a className="source" href={registryUrl} target="_blank" rel="noreferrer">중앙여심위 등록현황 전체 보기</a>
       </section>
       <div className="result-column">
+        {data?.partyPolls && <PartySupportTrend polls={data.partyPolls} updatedAt={data.partyPollsUpdatedAt} />}
         <section className="panel result-panel"><div className="result-panel-title"><Activity size={20} /><h2>정책 이슈 응답 추이</h2></div>
           <p className="section-description">같은 주제를 반복 조사한 공개 원문을 비교했어요. 시점 사이 간격은 그래프에 비례하지 않아요.</p>
           {(data?.trendSeries ?? trendSeries).map((series,i) => <Trend key={series.title} series={series} index={i} />)}

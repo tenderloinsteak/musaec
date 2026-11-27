@@ -1,6 +1,10 @@
 import { load } from "cheerio/slim";
 import { z } from "zod";
-import { registryUrl, snapshotPolls, trendSeries, webhookSpec, type PollEntry, type PollWatch } from "@/data/pollWatch";
+import nationalPartyPolls from "@/data/nationalPartyPolls.json";
+import { registryUrl, snapshotPolls, trendSeries, webhookSpec, type NationalPartyPoll, type PollEntry, type PollWatch } from "@/data/pollWatch";
+
+const archivedPartyPolls = nationalPartyPolls.polls as NationalPartyPoll[];
+const partyPollsUpdatedAt = nationalPartyPolls.collectedAt;
 
 const normalize = (value: string) => value.replace(/\s+/g, " ").trim();
 const lists = { result: null as PollWatch | null, pending: null as Promise<PollWatch> | null };
@@ -50,9 +54,11 @@ async function checkRegistry(): Promise<PollWatch> {
         return snapshotPolls.find(item => item.id === poll.id) ?? poll;
       }
     }));
-    return { checkedAt, liveConnected: true, latestPolls: entries, trendSeries, webhookSpec };
+    return { checkedAt, liveConnected: true, latestPolls: entries, trendSeries,
+      partyPolls: archivedPartyPolls.slice(-160), partyPollsUpdatedAt, webhookSpec };
   } catch {
-    return { checkedAt, liveConnected: false, latestPolls: lists.result?.latestPolls ?? snapshotPolls, trendSeries, webhookSpec };
+    return { checkedAt, liveConnected: false, latestPolls: lists.result?.latestPolls ?? snapshotPolls, trendSeries,
+      partyPolls: archivedPartyPolls.slice(-160), partyPollsUpdatedAt, webhookSpec };
   }
 }
 
