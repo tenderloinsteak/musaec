@@ -1,10 +1,7 @@
 import { load } from "cheerio/slim";
 import { z } from "zod";
-import nationalPartyPolls from "@/data/nationalPartyPolls.json";
+import { getNationalPollArchive } from "@/lib/nationalPollArchive";
 import { registryUrl, snapshotPolls, trendSeries, webhookSpec, type NationalPartyPoll, type PollEntry, type PollWatch } from "@/data/pollWatch";
-
-const archivedPartyPolls = nationalPartyPolls.polls as NationalPartyPoll[];
-const partyPollsUpdatedAt = nationalPartyPolls.collectedAt;
 
 const normalize = (value: string) => value.replace(/\s+/g, " ").trim();
 const lists = { result: null as PollWatch | null, pending: null as Promise<PollWatch> | null };
@@ -42,8 +39,9 @@ export function parseDetails(html: ReturnType<typeof load>) {
   };
 }
 
-async function checkRegistry(): Promise<PollWatch> {
+async function checkRegistry(refreshArchive = false): Promise<PollWatch> {
   const checkedAt = new Date().toISOString();
+  const archivePromise = getNationalPollArchive(refreshArchive);
   try {
     const registry = parseList(await read(registryUrl));
     if (!registry.length) throw new Error("No registered polls");
@@ -54,19 +52,21 @@ async function checkRegistry(): Promise<PollWatch> {
         return snapshotPolls.find(item => item.id === poll.id) ?? poll;
       }
     }));
+    const archive = await archivePromise;
     return { checkedAt, liveConnected: true, latestPolls: entries, trendSeries,
-      partyPolls: archivedPartyPolls.slice(-160), partyPollsUpdatedAt, webhookSpec };
+      partyPolls: archive.polls.slice(-160), partyPollsUpdatedAt: archive.updatedAt, partyPollSummary: archive.summary, webhookSpec };
   } catch {
+    const archive = await archivePromise;
     return { checkedAt, liveConnected: false, latestPolls: lists.result?.latestPolls ?? snapshotPolls, trendSeries,
-      partyPolls: archivedPartyPolls.slice(-160), partyPollsUpdatedAt, webhookSpec };
+      partyPolls: archive.polls.slice(-160), partyPollsUpdatedAt: archive.updatedAt, partyPollSummary: archive.summary, webhookSpec };
   }
 }
 
 export function getPollWatch(refresh = false) {
   const last = lists.result;
   const freshness = refresh || !last?.liveConnected ? 20_000 : 300_000;
-  if (last && Date.now() - Date.parse(last.checkedAt) < freshness) return Promise.resolve(last);
-  lists.pending ??= checkRegistry().then(result => {
+  if (!refresh && last && Date.now() - Date.parse(last.checkedAt) < freshness) return Promise.resolve(last);
+  lists.pending ??= checkRegistry(refresh).then(result => {
     lists.result = result;
     return result;
   }).finally(() => { lists.pending = null; });

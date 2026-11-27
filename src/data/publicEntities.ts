@@ -9,13 +9,18 @@ export const partyNames = [partyLabels.DPK, partyLabels.PPP, partyLabels.RKP, pa
 export const assemblySource = "https://open.assembly.go.kr/portal/openapi/main.do";
 export const pledgeSource = "https://policy.nec.go.kr/plc/policy/initUPAPolicy.do?menuId=PARTY9";
 
-type Mapping = { cardId: number; yes: Exclude<SwipeAnswer, "SKIP">; detail: string };
+type Mapping = { cardId: number; yes: Exclude<SwipeAnswer, "SKIP">; detail: string; sourceBillId?: string };
 export const voteMappings: Record<string, Mapping> = {
   "2203518": { cardId: 2, yes: "DISAGREE", detail: "이 의안에는 금융투자소득세를 폐지하는 내용이 들어 있습니다." },
   "2203525": { cardId: 15, yes: "AGREE", detail: "이 의안에는 상속·증여세 세율 인하와 상속세 자녀공제 확대가 들어 있습니다." },
   "2215406": { cardId: 4, yes: "AGREE", detail: "노후계획도시 정비 절차를 간소화하는 관련 의안입니다. 공공임대와의 우선순위는 표결하지 않았습니다." },
-  "2215443": { cardId: 16, yes: "AGREE", detail: "대형 플랫폼의 불법·허위정보 대응 의무를 두는 관련 의안입니다. 카드의 일부 쟁점과 비교합니다." },
+  "2215443": { cardId: 16, yes: "AGREE", detail: "대형 플랫폼의 불법·허위정보 대응 의무를 두는 관련 의안입니다. 카드의 일부 쟁점과 비교합니다.", sourceBillId: "PRC_A2K5E1J2S1A0M1A0B5S9V3M6P8U5E8" },
 };
+
+export function assemblyBillDetail(billId: string) {
+  const query = new URLSearchParams({ billId, currMenuNo: "2600044" });
+  return `https://likms.assembly.go.kr/bill/bi/billDetailPage.do?${query}`;
+}
 
 export type CodedPledge = { party: string; cardId: number; stance: Exclude<SwipeAnswer, "SKIP">; title: string; detail: string; url: string };
 const officialDocuments: Record<string, string> = {

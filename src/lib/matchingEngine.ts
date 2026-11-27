@@ -1,5 +1,5 @@
 import { answerLabels, axes, partyLabels, policies, stanceLabels } from "@/data/policies";
-import { legislators, officialPledgeVectors, partyNames, snapshot, voteMappings } from "@/data/publicEntities";
+import { assemblyBillDetail, legislators, officialPledgeVectors, partyNames, snapshot, voteMappings } from "@/data/publicEntities";
 import { polls } from "@/data/polls";
 import type { BlindMatchResult, Evidence, OptionalProfile, PeerGroupComparison, SelfStance, SwipeAnswer, UsualPartyInterest } from "@/types/musaec";
 
@@ -46,7 +46,7 @@ export function evaluateBlindChoices(profile: OptionalProfile, selfStance: SelfS
       return [{
         cardId: mapping.cardId, answer, title: vote.billName,
         detail: `${vote.date} 본회의 ${vote.vote}. ${mapping.detail}`,
-        url: vote.url, matches: answer === position,
+        url: assemblyBillDetail(mapping.sourceBillId ?? vote.billId), matches: answer === position,
       }];
     });
     return evidence.length ? [{ legislator, percent: rate(evidence), compared: evidence.length, evidence }] : [];

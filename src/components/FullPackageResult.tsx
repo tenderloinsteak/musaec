@@ -93,19 +93,27 @@ export function FullPackageResult({ result, answers, stance, constituency, onDee
       </div>
       <div className="result-column">
         <section className="panel result-panel"><div className="result-panel-title"><Compass size={21} /><h2>내 정책 나침반</h2></div>
+          <p className="section-description">각 축에서 오른쪽 방향과 일치한 응답 비율이에요. 50은 축의 가운데이며, 응답한 카드 수도 함께 표시해요.</p>
           <div className="axes">{axes.map(([name, left, right], index) => {
             const value = result.scores[index];
-            return <div className="axis" key={name}><div><strong>{name}</strong><span>{value === null ? "응답 없음" : `${value} / 100`}</span></div>
+            const answeredOnAxis = policies.filter(card => card.axis === index && (answers[card.id] === "AGREE" || answers[card.id] === "DISAGREE")).length;
+            return <div className="axis" key={name}><div><strong>{name}</strong><span>{value === null ? "응답 없음" : `${value} / 100 · ${answeredOnAxis}장`}</span></div>
+              <div className="axis-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
               <div className="axis-bar" aria-hidden="true">{value !== null && <i style={{ insetInlineStart: `${value}%` }} />}</div>
               <div><small>{left}</small><small>{right}</small></div></div>;
           })}</div>
         </section>
         <section className="panel result-panel"><div className="result-panel-title"><Users size={21} /><h2>내 집단의 여론 경향</h2></div>
-          <p className="section-description">공개 여론 경향 참고치 · 조사에서 나와 같은 답을 고른 비율</p>
+          <p className="section-description">각 막대는 찬성·반대 응답 비율이에요. 내 선택과 같은 쪽은 진한 색으로 표시해요.</p>
           {result.peers.length ? result.peers.map(peer => <div className="peer" key={peer.label}>
             <div className="peer-title"><strong>{peer.label}</strong><span>{peer.similarity}% <small>· {peer.items.length}건 평균</small></span></div>
             <ul>{peer.items.slice(0, 2).map(item => <li key={item.cardId}><strong>{policies[item.cardId - 1].category}</strong>
               <p>찬성 {item.support}% · 반대 {item.oppose}% · 내 답과 같음 {item.choiceShare}%</p>
+              <div className="peer-chart" aria-hidden="true">
+                <div className="peer-bar-row"><span>찬성</span><div className="peer-bar-track"><i className={answers[item.cardId] === "AGREE" ? "selected" : ""} style={{ width: `${Math.min(100, Math.max(0, item.support))}%` }} /></div><strong>{item.support}%</strong></div>
+                <div className="peer-bar-row"><span>반대</span><div className="peer-bar-track"><i className={answers[item.cardId] === "DISAGREE" ? "selected" : ""} style={{ width: `${Math.min(100, Math.max(0, item.oppose))}%` }} /></div><strong>{item.oppose}%</strong></div>
+                <div className="peer-bar-scale"><span>0%</span><span>100%</span></div>
+              </div>
               <a href={item.url} target="_blank" rel="noreferrer">{item.source} · {item.date}</a>
             </li>)}</ul>
           </div>) : <p className="empty">응답한 카드와 대조할 연령·지역 공개 교차표가 없어요.</p>}

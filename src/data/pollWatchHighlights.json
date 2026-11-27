@@ -1,0 +1,34 @@
+[
+  {
+    "id": "retirement-age-65",
+    "title": "법정 정년 65세 상향",
+    "points": [
+      {
+        "date": "2025.03.18–20",
+        "support": 79,
+        "url": "https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_616%2820250321%29.pdf"
+      },
+      {
+        "date": "2025.11.11–13",
+        "support": 72,
+        "url": "https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_641%2820251114%29.pdf"
+      }
+    ]
+  },
+  {
+    "id": "medical-school-admissions",
+    "title": "의대 입시 정원 확대 긍정 평가",
+    "points": [
+      {
+        "date": "2024.06.11–13",
+        "support": 66,
+        "url": "https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_586%2820240614%29.pdf"
+      },
+      {
+        "date": "2024.09.03–05",
+        "support": 56,
+        "url": "https://www.gallup.co.kr/dir/GallupKoreaDaily/GallupKoreaDailyOpinion_595%2820240906%29.pdf"
+      }
+    ]
+  }
+]
