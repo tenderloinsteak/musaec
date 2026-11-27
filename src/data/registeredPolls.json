@@ -1,0 +1,41 @@
+[
+  {
+    "id": "17381",
+    "title": "전국 정기(정례)조사 국회의원선거 대통령선거",
+    "pollster": "리서치웰",
+    "sponsor": "뉴데일리",
+    "method": "무선 ARS",
+    "registeredAt": "2026-11-27",
+    "detailUrl": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19645&menuNo=200467",
+    "period": "2026-11-25 ~ 2026-11-26",
+    "sample": "1005",
+    "margin": "95% 신뢰수준에 ±3.1%P",
+    "responseRate": "3.0%"
+  },
+  {
+    "id": "17380",
+    "title": "전국 정기(정례)조사 정당지지도 국회의원선거",
+    "pollster": "한국갤럽조사연구소",
+    "sponsor": "한국갤럽 자체 조사",
+    "method": "무선전화면접",
+    "registeredAt": "2026-11-26",
+    "detailUrl": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19644&menuNo=200467",
+    "period": "2026-11-24 ~ 2026-11-26",
+    "sample": "1000",
+    "margin": "95% 신뢰수준에 ±3.1%P",
+    "responseRate": "10.9%"
+  },
+  {
+    "id": "17378",
+    "title": "전국 정기(정례)조사 대통령선거 정당지지도 국정현안 등",
+    "pollster": "(주)코리아정보리서치",
+    "sponsor": "천지일보",
+    "method": "무선 ARS",
+    "registeredAt": "2026-11-25",
+    "detailUrl": "https://www.nesdc.go.kr/portal/bbs/B0000005/view.do?nttId=19641&menuNo=200467",
+    "period": "2026-11-23 ~ 2026-11-24",
+    "sample": "1007",
+    "margin": "95% 신뢰수준에 ±3.1%P",
+    "responseRate": "2.8%"
+  }
+]

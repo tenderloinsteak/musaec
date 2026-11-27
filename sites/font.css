@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Noto Sans KR Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("./noto-sans-kr-musaec.woff") format("woff");
+}

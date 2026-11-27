@@ -1,0 +1,710 @@
+[
+  {
+    "name": "강득구",
+    "party": "더불어민주당",
+    "constituency": "경기 안양시만안구",
+    "committee": "기후위기 특별위원회, 국토교통위원회",
+    "memberCode": "8P37634C",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/0410a0c8e24b474cac2fd79c7700ca2f.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "기권"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 80
+  },
+  {
+    "name": "강준현",
+    "party": "더불어민주당",
+    "constituency": "세종특별자치시을",
+    "committee": "정무위원회",
+    "memberCode": "5KV96424",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/cf61b325757141748e07e055e1541468.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 83
+  },
+  {
+    "name": "강대식",
+    "party": "국민의힘",
+    "constituency": "대구 동구군위군을",
+    "committee": "국토교통위원회, 예산결산특별위원회",
+    "memberCode": "L2I9861C",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/d1fe9f0902d84f0ba74f721d3298be7f.png",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "기권"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "찬성"
+      }
+    ],
+    "agreeRate": 100
+  },
+  {
+    "name": "강명구",
+    "party": "국민의힘",
+    "constituency": "경북 구미시을",
+    "committee": "행정안전위원회",
+    "memberCode": "9901388T",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/9f095290d68b47638983c7db100c2eb0.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "기권"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "불참"
+      }
+    ],
+    "agreeRate": 100
+  },
+  {
+    "name": "강경숙",
+    "party": "조국혁신당",
+    "constituency": "비례대표",
+    "committee": "교육위원회, 예산결산특별위원회",
+    "memberCode": "T2T8225E",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/68f83caf0c9e4546b1694ead863f45ce.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "기권"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "반대"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 60
+  },
+  {
+    "name": "김선민",
+    "party": "조국혁신당",
+    "constituency": "비례대표",
+    "committee": "과학기술정보방송통신위원회",
+    "memberCode": "7GW5372Y",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/f8e6febfc742428098fe19ec2cea1073.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "반대"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 60
+  },
+  {
+    "name": "이주영",
+    "party": "개혁신당",
+    "constituency": "비례대표",
+    "committee": "교육위원회",
+    "memberCode": "WI719547",
+    "photoUrl": null,
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "반대"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "반대"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "찬성"
+      }
+    ],
+    "agreeRate": 60
+  },
+  {
+    "name": "이준석",
+    "party": "개혁신당",
+    "constituency": "경기 화성시을",
+    "committee": "제9회전국동시지방선거투표용지부족사태등국민참정권침해진상규명및선거관리개혁을위한국정조사특별위원회, 예산결산특별위원회, 재정경제기획위원회",
+    "memberCode": "QWL7778X",
+    "photoUrl": null,
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "찬성"
+      }
+    ],
+    "agreeRate": 100
+  },
+  {
+    "name": "윤종오",
+    "party": "진보당",
+    "constituency": "울산 북구",
+    "committee": "국토교통위원회, 국회운영위원회",
+    "memberCode": "3TP65086",
+    "photoUrl": null,
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "기권"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "반대"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "반대"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 0
+  },
+  {
+    "name": "전종덕",
+    "party": "진보당",
+    "constituency": "비례대표",
+    "committee": "연금개혁 특별위원회, 보건복지위원회",
+    "memberCode": "P8A4624C",
+    "photoUrl": null,
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "찬성"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "반대"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "불참"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "반대"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 25
+  },
+  {
+    "name": "강선우",
+    "party": "무소속",
+    "constituency": "서울 강서구갑",
+    "committee": "농림축산식품해양수산위원회",
+    "memberCode": "MNZ4401T",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/129a16b2bcda41578deb4f1f1009f297.jpg",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 67
+  },
+  {
+    "name": "김병기",
+    "party": "무소속",
+    "constituency": "서울 동작구갑",
+    "committee": "국방위원회",
+    "memberCode": "8Q88373R",
+    "photoUrl": "https://www.assembly.go.kr/static/portal/img/openassm/new/cbfebf9f86b047648b600a3879b7cfd2.png",
+    "recentVotes": [
+      {
+        "billId": "PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "billNo": "2222446",
+        "billName": "지방주도성장을 위한 초광역권전략산업특구 특별위원회 구성결의안(국회운영위원장)",
+        "date": "2026-11-05",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_5A75C9B8C7E9467CBD4DD34DF08498",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "billNo": "2221605",
+        "billName": "응급의료에 관한 법률 일부개정법률안(대안)(보건복지위원장)",
+        "date": "2026-10-01",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2H6E0G9I1V5H2J0P4F1L4Z4M8D2M5",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "billNo": "2215406",
+        "billName": "노후계획도시 정비 및 지원에 관한 특별법 일부개정법률안(대안)(국토교통위원장)",
+        "date": "2026-01-15",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2G5Q1I2C0L9Z1F5D0U1M3A2A7G2O1",
+        "vote": "불참"
+      },
+      {
+        "billId": "PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "billNo": "2215443",
+        "billName": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 일부개정법률안(대안)(최민희의원등 1인 외 165인)",
+        "date": "2025-12-24",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2W5S1I2J2K3A1G1A3M0N0R4A0Q3D2",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "billNo": "2203518",
+        "billName": "소득세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_G2R4Q0P9H0N2Q1J6P4Z3K5D5G4E3D0",
+        "vote": "찬성"
+      },
+      {
+        "billId": "ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "billNo": "2203525",
+        "billName": "상속세 및 증여세법 일부개정법률안(정부)",
+        "date": "2024-12-10",
+        "url": "https://likms.assembly.go.kr/bill/billDetail.do?billId=ARC_X2O4L0L9E0U2G1R6D4J8E2F0U7Q1H1",
+        "vote": "반대"
+      }
+    ],
+    "agreeRate": 67
+  }
+]

@@ -1,4 +1,4 @@
-export type OptionalProfile = Partial<Record<"gender" | "ageGroup" | "region" | "housing" | "income", string>>;
+export type OptionalProfile = Partial<Record<"gender" | "ageGroup" | "region" | "housing" | "income" | "constituency", string>>;
 export type SelfStance = "PROGRESSIVE" | "MODERATE" | "CONSERVATIVE" | "UNSURE";
 export type UsualPartyInterest = "NONE" | "DPK" | "PPP" | "RKP" | "NRP" | "OTHER" | "PROGRESSIVE_PARTY";
 export type SwipeAnswer = "AGREE" | "SKIP" | "DISAGREE";
