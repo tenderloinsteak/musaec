@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-30T13:22:15.854Z",
-  "generatedAt": "2026-11-30T13:22:15.854Z",
+  "checkedAt": "2026-12-01T04:08:48.424Z",
+  "generatedAt": "2026-12-01T04:08:48.424Z",
   "sources": [
     {
       "id": "yonhap",
@@ -18,6 +18,816 @@
     }
   ],
   "articles": [
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "뿌리업계 \"기업 수준별 AI 전환 지원·수요기업 연계 강화해야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201056600030",
+      "publishedAt": "2026-12-01T04:00:00.000Z",
+      "category": "경제",
+      "id": "9b6cbb145aa939d9b3d8"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'김정은 첫 국빈 방중' 베이징 긴장감…경찰력 늘리고 검문 강화",
+      "url": "https://www.yna.co.kr/view/AKR20261201102700083",
+      "publishedAt": "2026-12-01T03:59:43.000Z",
+      "category": "사회",
+      "id": "15fd433c8bf281d8fa93"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "경찰, '김병기 탄원 묵인 의혹' 김현지 靑 부속실장 불송치",
+      "url": "https://www.yna.co.kr/view/AKR20261201103100004",
+      "publishedAt": "2026-12-01T03:58:41.000Z",
+      "category": "사회",
+      "id": "8bd0faec3327bf29ce17"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "30인 미만 사업장 노동감독권 지방정부 위임",
+      "url": "https://www.yna.co.kr/view/AKR20261201049900530",
+      "publishedAt": "2026-12-01T03:58:16.000Z",
+      "category": "정치",
+      "id": "405906f9523334be9906"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "올해 베스트셀러는 '프로젝트 헤일메리'…\"SF 1위는 23년 만\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201100100005",
+      "publishedAt": "2026-12-01T03:55:57.000Z",
+      "category": "기타",
+      "id": "998346c68da6235dad02"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "\"광주 군공항 분산배치 철회\"…국방부 향해 외친 충주시민들",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233914",
+      "publishedAt": "2026-12-01T03:55:00.000Z",
+      "category": "기타",
+      "id": "d53afe1453ac36b41135"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'선거법 위반' 신안군청 공무원 도주 장기화…경찰, 수사 중지",
+      "url": "https://www.yna.co.kr/view/AKR20261201102400054",
+      "publishedAt": "2026-12-01T03:46:47.000Z",
+      "category": "정치",
+      "id": "3f6783264b010f547a6c"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'가능한 사랑', 美 고담어워즈 2관왕…국제장편영화상·각본상(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261201061151005",
+      "publishedAt": "2026-12-01T03:45:49.000Z",
+      "category": "국제",
+      "id": "9cb29699c6f7a809feb2"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "생명안전기본법 3일 시행…안전사고 피해자 알권리 보장",
+      "url": "https://www.yna.co.kr/view/AKR20261201058400530",
+      "publishedAt": "2026-12-01T03:44:09.000Z",
+      "category": "사회",
+      "id": "3c3eecc0a842772be6df"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "지방선거 이틀만에 대만 국민당 2인자 만난 中 \"분열 활동안돼\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201100300009",
+      "publishedAt": "2026-12-01T03:43:25.000Z",
+      "category": "정치",
+      "id": "01db7c6533dd5a1928e8"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
+      "url": "https://www.yna.co.kr/view/AKR20261201102100004",
+      "publishedAt": "2026-12-01T03:42:13.000Z",
+      "category": "정치",
+      "id": "64c70c508c6c86652ab0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201101700061",
+      "publishedAt": "2026-12-01T03:40:05.000Z",
+      "category": "경제",
+      "id": "f228db60d2c6d7ce1f87"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'슈퍼스타' 김도영, 프로야구 선수들이 뽑은 올해의 선수",
+      "url": "https://www.yna.co.kr/view/AKR20261201102200007",
+      "publishedAt": "2026-12-01T03:36:09.000Z",
+      "category": "기타",
+      "id": "1cb6eb6c4997fc1e834a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "NBA 지난 시즌 우승팀 뉴욕, 백악관 방문 안 할 듯",
+      "url": "https://www.yna.co.kr/view/AKR20261201101900007",
+      "publishedAt": "2026-12-01T03:34:16.000Z",
+      "category": "기타",
+      "id": "6f51c6405d43c1dcf4eb"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'의료·복지 예우' 민주유공자법 국무회의 통과…내년 6월께 시행",
+      "url": "https://www.yna.co.kr/view/AKR20261201026800001",
+      "publishedAt": "2026-12-01T03:29:54.000Z",
+      "category": "사회",
+      "id": "6292603c8658e8d985e5"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "전국 판사들 이례적 강경 입장…\"재판 이유로 탄핵, 선 넘어\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201100700004",
+      "publishedAt": "2026-12-01T03:24:51.000Z",
+      "category": "기타",
+      "id": "8d87d836b98c0d6d96c0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'미중회담 앞서 북중회담' 시진핑 속내는…\"한반도 영향력 확대\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201098700083",
+      "publishedAt": "2026-12-01T03:18:01.000Z",
+      "category": "기타",
+      "id": "dc3ce1a3e31c07850c4d"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "이임성 조작기소 특검 \"원칙대로, 공정하게 명경지수 자세로 임할 것\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233913",
+      "publishedAt": "2026-12-01T03:18:00.000Z",
+      "category": "기타",
+      "id": "993db0240b04bcbd061c"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "용혜인 '공직선거법 위반 혐의' 송치…당명 적힌 옷 착용(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261201057851004",
+      "publishedAt": "2026-12-01T03:16:31.000Z",
+      "category": "정치",
+      "id": "c5b48e1420b3aa0d3bd5"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "세종서 트럭 실려있던 리튬배터리 불…21분 만에 꺼져",
+      "url": "https://www.yna.co.kr/view/AKR20261201099000063",
+      "publishedAt": "2026-12-01T03:10:08.000Z",
+      "category": "기타",
+      "id": "23846026d6dd7875cbe7"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'국빈' 김정은, 시진핑 영접받나…수행단·시찰장소도 주목",
+      "url": "https://www.yna.co.kr/view/AKR20261201099100504",
+      "publishedAt": "2026-12-01T03:08:20.000Z",
+      "category": "기타",
+      "id": "d1e22a71672900e04b3e"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "이 대통령 등산화가 2018년산?…청와대, 라벨 공개하며 반박",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233912",
+      "publishedAt": "2026-12-01T03:06:00.000Z",
+      "category": "정치",
+      "id": "60f99647fe01fe7863a6"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "경산동부초 권유지 교사 등 30명에 '올해의 과학교사상'",
+      "url": "https://www.yna.co.kr/view/AKR20261201068000017",
+      "publishedAt": "2026-12-01T03:05:54.000Z",
+      "category": "사회",
+      "id": "1101f364295959deb0ae"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "SOOP, 철권 리그 시즌2 개막…'무릎'·'아슬란 애쉬' 출전 전망",
+      "url": "https://www.yna.co.kr/view/AKR20261201097800017",
+      "publishedAt": "2026-12-01T03:05:20.000Z",
+      "category": "기타",
+      "id": "80d5893f4d86b7421da4"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "대법 국제콘퍼런스 이틀 차…\"사법부 독립 심각하게 위협\" 진단",
+      "url": "https://www.yna.co.kr/view/AKR20261201099400004",
+      "publishedAt": "2026-12-01T03:05:01.000Z",
+      "category": "국제",
+      "id": "735bb706358ca903d8d3"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'모두의 AI' 이달 15일 출시…\"유료 버전의 90% 성능 도달\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201099700017",
+      "publishedAt": "2026-12-01T03:04:34.000Z",
+      "category": "기타",
+      "id": "d40e7478fdd850b5afa5"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "\"위기의 네타냐후, 야권에 '이란 공격' 제안…집권연장 승부수\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201095700009",
+      "publishedAt": "2026-12-01T03:02:39.000Z",
+      "category": "기타",
+      "id": "fa15ea039f8a26735e1f"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+      "url": "https://www.yna.co.kr/view/AKR20261201098800008",
+      "publishedAt": "2026-12-01T03:01:13.000Z",
+      "category": "기타",
+      "id": "11038fc2631df8e54645"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "고령층, 살림살이 나아졌지만…6.5년은 아픈 채 산다",
+      "url": "https://www.yna.co.kr/view/AKR20261201092100002",
+      "publishedAt": "2026-12-01T03:00:53.000Z",
+      "category": "기타",
+      "id": "cc57a8d2c2f7312c8144"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "與 '세종 학교 흉기난동'에 \"보완입법 속도\"…野 \"방지책 필요\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201096000001",
+      "publishedAt": "2026-12-01T03:00:52.000Z",
+      "category": "사회",
+      "id": "c1a41eeee33f2ce9ace4"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "GS네오텍·LG전자, AI 데이터센터 액체냉각 사업 협력",
+      "url": "https://www.yna.co.kr/view/AKR20261201098300017",
+      "publishedAt": "2026-12-01T03:00:44.000Z",
+      "category": "기타",
+      "id": "214f099ba17860bfa35b"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[게시판] 인권위·이주인권단체, 3∼4일 제4회 전국이주인권대회",
+      "url": "https://www.yna.co.kr/view/AKR20261201022200004",
+      "publishedAt": "2026-12-01T03:00:18.000Z",
+      "category": "기타",
+      "id": "2f8b29a96106f1e07af9"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "한랭질환 감시체계 시작…지난겨울 한랭질환자 57%가 65세 이상",
+      "url": "https://www.yna.co.kr/view/AKR20261201033800530",
+      "publishedAt": "2026-12-01T03:00:17.000Z",
+      "category": "기타",
+      "id": "ae25f8c53df1a804f992"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "물위기 시대 '발전용댐' 역할은…국가물관리위 하반기 토론회",
+      "url": "https://www.yna.co.kr/view/AKR20261201044800530",
+      "publishedAt": "2026-12-01T03:00:15.000Z",
+      "category": "기타",
+      "id": "3ad3b8a10326ce76688f"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "우수 여성친화도시에 충남 천안·경기 파주·경북 경산",
+      "url": "https://www.yna.co.kr/view/AKR20261201047700530",
+      "publishedAt": "2026-12-01T03:00:15.000Z",
+      "category": "기타",
+      "id": "860da388ba3e8a9fd897"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "2029년 연결내부회계관리 확대…자산 5천억원 이상 상장사 대상",
+      "url": "https://www.yna.co.kr/view/AKR20261201060600002",
+      "publishedAt": "2026-12-01T03:00:14.000Z",
+      "category": "기타",
+      "id": "2f5740f76d6d6c0c796d"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "쌀값 5.5배·환율 7.1배 폭등…북한 시장 3년 만에 무슨 일이",
+      "url": "https://www.yna.co.kr/view/AKR20261201051500002",
+      "publishedAt": "2026-12-01T03:00:13.000Z",
+      "category": "국제",
+      "id": "6e71a92fd6f5d23dd496"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "토양 가치 지켜온 30년 돌아보다…정부 기념식 개최",
+      "url": "https://www.yna.co.kr/view/AKR20261201051900530",
+      "publishedAt": "2026-12-01T03:00:13.000Z",
+      "category": "정치",
+      "id": "d3ac3372f2f01a5e28e5"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "미국 금리·기업실적 호조에…3분기 해외증권 투자 212억달러↑",
+      "url": "https://www.yna.co.kr/view/AKR20261201064200002",
+      "publishedAt": "2026-12-01T03:00:12.000Z",
+      "category": "경제",
+      "id": "b6510a18dcd7c64fc9cf"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "금감원 \"커버드콜 ETF, 높은 분배금에도 원금손실 가능\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201066400002",
+      "publishedAt": "2026-12-01T03:00:12.000Z",
+      "category": "기타",
+      "id": "4e0f92f26ce52af356c9"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "근로복지공단, 지역사회 공헌 인정기관으로 선정",
+      "url": "https://www.yna.co.kr/view/AKR20261201055800530",
+      "publishedAt": "2026-12-01T03:00:11.000Z",
+      "category": "사회",
+      "id": "491af6888070e67f1555"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "원주시·예산군·거제시, 청소년정책 우수 지방정부 대통령 표창",
+      "url": "https://www.yna.co.kr/view/AKR20261201061300530",
+      "publishedAt": "2026-12-01T03:00:10.000Z",
+      "category": "정치",
+      "id": "aca95b93adfeb8a804c0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "10월 온라인쇼핑 거래액 24.7조원…장보기·수입 전기차 강세",
+      "url": "https://www.yna.co.kr/view/AKR20261201071800002",
+      "publishedAt": "2026-12-01T03:00:10.000Z",
+      "category": "기타",
+      "id": "88242269945af15cd454"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "한국GM 연구법인 노조 \"2년치 임협 요구는 교섭력 약화 시도\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201078300065",
+      "publishedAt": "2026-12-01T03:00:09.000Z",
+      "category": "기타",
+      "id": "8bd6e602874b3340eb8a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "민관이 함께 청소년 디지털안전망 구축…'디지털 세이프' 토론회",
+      "url": "https://www.yna.co.kr/view/AKR20261201069000530",
+      "publishedAt": "2026-12-01T03:00:09.000Z",
+      "category": "사회",
+      "id": "6063e8c81407239c5502"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "AI·데이터로 국민 불편 줄인다…책임운영기관 혁신 성과 공유",
+      "url": "https://www.yna.co.kr/view/AKR20261201080000530",
+      "publishedAt": "2026-12-01T03:00:08.000Z",
+      "category": "기타",
+      "id": "3acaa06f1217ff873b76"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "올해 국외도피사범 1천여명 송환…경찰, 아세안과 스캠 공동대응",
+      "url": "https://www.yna.co.kr/view/AKR20261201083800004",
+      "publishedAt": "2026-12-01T03:00:08.000Z",
+      "category": "사회",
+      "id": "6863a0c5f7cb930d2a8b"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "기업 37% \"내년 투자 확대\"…300인 이상 기업 35% 채용 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261201082700003",
+      "publishedAt": "2026-12-01T03:00:07.000Z",
+      "category": "경제",
+      "id": "6457e850dac1874435d4"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "다자녀 청약통장 사들여 419억 상당 39채 당첨…브로커 등 검거",
+      "url": "https://www.yna.co.kr/view/AKR20261201089600004",
+      "publishedAt": "2026-12-01T03:00:06.000Z",
+      "category": "기타",
+      "id": "641ccf950e95a0b9ed38"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "경찰, 인터폴 마약대응팀 서울 유치 공식화…총회서 의향서 전달",
+      "url": "https://www.yna.co.kr/view/AKR20261201090700004",
+      "publishedAt": "2026-12-01T03:00:06.000Z",
+      "category": "사회",
+      "id": "d904f0ed9f4d70b4d884"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "중기부, 6개 권역별 창업중심대학 공모…대학별 연간 64억 투입",
+      "url": "https://www.yna.co.kr/view/AKR20261201062100030",
+      "publishedAt": "2026-12-01T03:00:05.000Z",
+      "category": "사회",
+      "id": "a3fff9b0ea35cfbb987a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "소방청, 카드결제량으로 인파밀집 감지…빅데이터 활용 재난대응",
+      "url": "https://www.yna.co.kr/view/AKR20261201069600530",
+      "publishedAt": "2026-12-01T03:00:04.000Z",
+      "category": "사회",
+      "id": "8ccebf51a07abe085762"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "대다수 직원 볼 수 있는 자료 경쟁사 유출…대법 \"영업비밀\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201092700004",
+      "publishedAt": "2026-12-01T03:00:03.000Z",
+      "category": "기타",
+      "id": "b6383af4e68a5f634c40"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "삼성, 이웃사랑 성금 500억원 기탁…28년째 연말 나눔",
+      "url": "https://www.yna.co.kr/view/AKR20261201037500003",
+      "publishedAt": "2026-12-01T03:00:03.000Z",
+      "category": "기타",
+      "id": "9e71d678350e958c2b80"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "\"○○동 상권 어때\" 하면 AI가 척척…중기부, AI도우미 시범 운영",
+      "url": "https://www.yna.co.kr/view/AKR20261201079600030",
+      "publishedAt": "2026-12-01T03:00:03.000Z",
+      "category": "기타",
+      "id": "045c9b21f3a6ab840eff"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "올해 인신매매 피해자 55명 확인…누적 112명 중 82% 외국인",
+      "url": "https://www.yna.co.kr/view/AKR20261201081800530",
+      "publishedAt": "2026-12-01T03:00:02.000Z",
+      "category": "기타",
+      "id": "ca47da3f5eec52ec2a4c"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "자녀의 자살 위기 신호 어떻게 알아챌까…서울교육청·EBS 특집",
+      "url": "https://www.yna.co.kr/view/AKR20261201083100530",
+      "publishedAt": "2026-12-01T03:00:01.000Z",
+      "category": "사회",
+      "id": "57b33b5b61ecdc941cf0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "할인 판매하면 '대리점 계약 해지' 조항…시몬스, 공정위 제재",
+      "url": "https://www.yna.co.kr/view/AKR20261201080700002",
+      "publishedAt": "2026-12-01T03:00:01.000Z",
+      "category": "기타",
+      "id": "177111f3e03dc12523e1"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[알림] 연합뉴스 콘텐츠 저작권 고지",
+      "url": "https://www.yna.co.kr/view/AKR20261201099500011",
+      "publishedAt": "2026-12-01T03:00:00.000Z",
+      "category": "기타",
+      "id": "85784db9451c4c0e40a6"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "충북 인구 순유입 10년 새 최다…청년층도 순유입 전환",
+      "url": "https://www.yna.co.kr/view/AKR20261201093500064",
+      "publishedAt": "2026-12-01T03:00:00.000Z",
+      "category": "기타",
+      "id": "6f9dd1af50c0647d4cca"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "신종 미신고 코인 영업 잡는다…FIU \"가상자산 신고 매뉴얼 개정\"",
+      "url": "https://www.yna.co.kr/view/AKR20261201092000002",
+      "publishedAt": "2026-12-01T03:00:00.000Z",
+      "category": "기타",
+      "id": "891a1d624fcc1c9de178"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "최민희 \"징계 난 날, 정청래와 술 한잔했다\" / '흉기피습' 교직원, 끝내 사망 [정오블핑]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233909",
+      "publishedAt": "2026-12-01T03:00:00.000Z",
+      "category": "기타",
+      "id": "a1e64e7d599cd34a6561"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "5G 무제한에 덜쓰면 포인트로…KT, 디지털 통신브랜드 냅냅 출시(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261201051851017",
+      "publishedAt": "2026-12-01T02:59:40.000Z",
+      "category": "기타",
+      "id": "bdca73743d2d59c53dd3"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "가뭄 시련 겪은 강릉에 겨울 산불…9년 전 악몽에 '철렁'",
+      "url": "https://www.yna.co.kr/view/AKR20261201097900062",
+      "publishedAt": "2026-12-01T02:58:37.000Z",
+      "category": "기타",
+      "id": "a7a15d717d811d3a1db9"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "비명 소리 듣고 뛰쳐나간 보건교사…흉기 제지하다 중상",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233910",
+      "publishedAt": "2026-12-01T02:36:00.000Z",
+      "category": "사회",
+      "id": "e497e93dd3a068bbb3b4"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "입 닫은 '흉기 난동범'…경찰, '살인'으로 혐의 변경",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233908",
+      "publishedAt": "2026-12-01T02:29:00.000Z",
+      "category": "사회",
+      "id": "d77697405d1f7c95913c"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "이 대통령 \"미룰 일 아니다\"…가석방 없는 무기형 등 주문 [현장영상]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233907",
+      "publishedAt": "2026-12-01T02:25:00.000Z",
+      "category": "정치",
+      "id": "d0a2d969e66fa0436b3a"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "경찰, '한양대 논술 초소형 카메라' 20대 구속영장 신청",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233906",
+      "publishedAt": "2026-12-01T02:18:00.000Z",
+      "category": "사회",
+      "id": "055fec4218a3d93cc143"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "'당원권 2년 정지' 최민희, 재심 신청..\"너무 가혹한 결정\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233905",
+      "publishedAt": "2026-12-01T02:16:00.000Z",
+      "category": "기타",
+      "id": "0f2fd55d419f7161e505"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "[속보] 조작기소특검, 이 대통령 이해충돌 우려에 \"관련 사건 잘살필 것\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233904",
+      "publishedAt": "2026-12-01T02:11:00.000Z",
+      "category": "정치",
+      "id": "6a102fb9aedb30ef2062"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "김민석 \"국민 배당, 좋은 아이디어 차원\"…국힘 \"또, 또 현금살포\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233902",
+      "publishedAt": "2026-12-01T01:51:00.000Z",
+      "category": "기타",
+      "id": "62182d43e8465da58634"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "'성폭행' 남경주 감싼 유준상 사과…\"피해자께 고통 드려\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233901",
+      "publishedAt": "2026-12-01T01:50:00.000Z",
+      "category": "기타",
+      "id": "18e36c5973e4575bb096"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "법관회의 '탄핵 반대'에…여 \"제 식구 감싸기\" vs 야 \"작지만 큰 용기\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233900",
+      "publishedAt": "2026-12-01T01:49:00.000Z",
+      "category": "기타",
+      "id": "4becaf4f7945d065bd74"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "“배신자” 공방 격화…국힘, 당권파·친한계 갈등 증폭 [아침&매일경제]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233898",
+      "publishedAt": "2026-12-01T01:41:00.000Z",
+      "category": "경제",
+      "id": "7ae3fc88ecdb4b2e4ba5"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "[뉴스원샷] \"정치적 사망 선고\" 반발한 최민희…출구 안 보이는 與 내분 [아침&매일경제]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233897",
+      "publishedAt": "2026-12-01T01:41:00.000Z",
+      "category": "정치",
+      "id": "45af9eae9f47fb62ede9"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "[알고보면] '제자 성폭행' 남경주 1심 징역 1년 6개월…탄원서 제출한 동료 배우들 [아침&매일경제]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233896",
+      "publishedAt": "2026-12-01T01:41:00.000Z",
+      "category": "경제",
+      "id": "1ea56c3a83775c973903"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "北, 김정은 전용 열차로 새벽 중국 진입…부인 리설주 동행 [아침&매일경제]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233895",
+      "publishedAt": "2026-12-01T01:41:00.000Z",
+      "category": "경제",
+      "id": "35baceacd33190cb0ef7"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "2026년 12월 1일 매일경제 1면…증안펀드 실탄 장전 18년 만에 가동 채비 [아침&매일경제]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233894",
+      "publishedAt": "2026-12-01T01:41:00.000Z",
+      "category": "경제",
+      "id": "fd5faa6948007f62a809"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "삼성전자 노조, 임단협 시동…내년 성과급 얼마나?",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233891",
+      "publishedAt": "2026-12-01T01:21:00.000Z",
+      "category": "기타",
+      "id": "07f1423cd13e23aa78a3"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "[속보] 강릉 산불 약 7시간 만에 주불 진화 완료",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233889",
+      "publishedAt": "2026-12-01T01:16:00.000Z",
+      "category": "기타",
+      "id": "dc0b307c1a95e5ccde29"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "지난달 수출 1216억달러 '사상 최대'…주력 수출품 줄줄이 '껑충'",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233888",
+      "publishedAt": "2026-12-01T01:15:00.000Z",
+      "category": "경제",
+      "id": "6f92301bbcca583abe87"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "김민석 \"조희대 탄핵소추안, 거의 정리된 단계\"",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233887",
+      "publishedAt": "2026-12-01T01:11:00.000Z",
+      "category": "기타",
+      "id": "d6b74f6fb9c4e6fb9a13"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "\"나는 바보다\" 복창까지…'심야 소집' DL 회장 폭로 '봇물' [포크뉴스]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233886",
+      "publishedAt": "2026-12-01T01:06:00.000Z",
+      "category": "기타",
+      "id": "7a5e91db29d66f4b95be"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "'성폭행' 남경주 감싼 동료 배우들…\"너무 실망\" 거센 역풍 [포크뉴스]",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233885",
+      "publishedAt": "2026-12-01T00:49:00.000Z",
+      "category": "기타",
+      "id": "7980427910c46c0be2b8"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "[마라톤, 그 별별 이야기]② 러닝송",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5233883",
+      "publishedAt": "2026-12-01T00:44:00.000Z",
+      "category": "기타",
+      "id": "1b79aa6dc22f6533925b"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "K-에듀파인 협상 60일째 멈춰…지역 중소기업 피해 확산 우려",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233881",
+      "publishedAt": "2026-12-01T00:34:00.000Z",
+      "category": "경제",
+      "id": "c1f36794d0746484c824"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "얼음 사라진 '플라스틱 썰매장'…포근한 겨울에 바뀌는 겨울축제",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00013&news_seq_no=5233875",
+      "publishedAt": "2026-12-01T00:03:00.000Z",
+      "category": "기타",
+      "id": "c73f13843e4ba3e42cb8"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "NH농협생명, 올해 8차례 농촌 의료지원…농업인 2천 명 진료",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233874",
+      "publishedAt": "2026-11-30T23:47:00.000Z",
+      "category": "사회",
+      "id": "750b05e7e0c542348e0d"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "중국인이 일본 여대생을 선로로 '툭'…열차 치여 참변",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233873",
+      "publishedAt": "2026-11-30T23:43:00.000Z",
+      "category": "국제",
+      "id": "d23bc7bc0af0c16f994a"
+    },
+    {
+      "sourceId": "mbn",
+      "sourceName": "MBN",
+      "title": "강이슬, 최연소·최소 경기 3점 슛 900개 '새 이정표'…우리은행 4연패 탈출",
+      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5233872",
+      "publishedAt": "2026-11-30T23:38:00.000Z",
+      "category": "경제",
+      "id": "109fd86ff33229f6bd44"
+    },
     {
       "sourceId": "yonhap",
       "sourceName": "연합뉴스",
@@ -1367,834 +2177,208 @@
       "publishedAt": "2026-11-30T02:22:29.000Z",
       "category": "기타",
       "id": "3564011ce1f01238fab6"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "인천시, '글로벌 AI 허브 유치'에 지역사회 맞손",
-      "url": "https://www.yna.co.kr/view/AKR20261130079100065",
-      "publishedAt": "2026-11-30T02:22:19.000Z",
-      "category": "사회",
-      "id": "15e870885d6b3cc885a3"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "'김정은 방중' 발표에… 청와대 \"현지 변화 예의주시\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233658",
-      "publishedAt": "2026-11-30T02:14:00.000Z",
-      "category": "기타",
-      "id": "df5c66cc91e9f33e5976"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "북 김정은, 중국 '국빈 방문'한다…\"시진핑 초청\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233657",
-      "publishedAt": "2026-11-30T02:14:00.000Z",
-      "category": "국제",
-      "id": "0b0428b5cf9e19138141"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[단독] \"왜 차고지에 내려주느냐\"…흉기 들고 버스 회사 찾아간 60대 남성 구속 송치",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233656",
-      "publishedAt": "2026-11-30T02:10:00.000Z",
-      "category": "기타",
-      "id": "148477a07b131c7dc9c3"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "군 입대 '정신질환 면제' 강화 추진에…인권센터 \"철회하라\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233655",
-      "publishedAt": "2026-11-30T02:09:00.000Z",
-      "category": "기타",
-      "id": "c6e90009bbfb0dbe8189"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233654",
-      "publishedAt": "2026-11-30T02:05:00.000Z",
-      "category": "기타",
-      "id": "aeb0835f6813990c5274"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "매번 화제되는 광화문 글판…올 겨울 문구는 '이것'",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233653",
-      "publishedAt": "2026-11-30T01:56:00.000Z",
-      "category": "기타",
-      "id": "50339db0bcce2a615ffe"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "세종 중학교서 흉기 난동…교직원 등 3명 부상",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233650",
-      "publishedAt": "2026-11-30T01:46:00.000Z",
-      "category": "사회",
-      "id": "f2c10b7f4bef2ca72755"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233648",
-      "publishedAt": "2026-11-30T01:42:00.000Z",
-      "category": "사회",
-      "id": "0e4d415ae5da33648bb5"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "민주당, 4년 10개월만 '최저 지지율' 31.8%⋯국힘과 격차 10.8%p",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233647",
-      "publishedAt": "2026-11-30T01:32:00.000Z",
-      "category": "기타",
-      "id": "ed97af64cc935c674973"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "오늘 전국 법관 대표회의…'조희대 탄핵'에 공동 입장 나올지 주목 [아침&매일경제]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233646",
-      "publishedAt": "2026-11-30T01:30:00.000Z",
-      "category": "경제",
-      "id": "e15e2733eb8800fe4ded"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[뉴스원샷] \"김민석 사퇴\" 친청계 집회까지…거리로 번진 與與 갈등 [아침&매일경제]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233645",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "경제",
-      "id": "22885cc031ea44f30d70"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "법정 다툼으로까지 '조작 징계' 공방…한동훈 \"제명 무효 소송 낼 것\" [아침&매일경제]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233644",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "경제",
-      "id": "4535bfa0576c646499ff"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[알고보면] 김정은, 주중 방중 징후…내달 4일까지 단둥 호텔 예약 중단 [아침&매일경제]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233643",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "경제",
-      "id": "a6d3ed146cfd103cebb9"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "이용철 \"공소취소, 법과 원칙따라 검사들이 처리할 것\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233642",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "기타",
-      "id": "d57f16c5929536ac22d6"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "2026년 11월 30일 매일경제 1면…이 대통령 \"내 정치적 운명 걸고 호남팹 조성\" [아침&매일경제]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233641",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "정치",
-      "id": "c8b9eb39bcd2d174440e"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "'당내 화합' 공동성명에…김민석 \"말씀 무겁게 받들 것\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233640",
-      "publishedAt": "2026-11-30T01:29:00.000Z",
-      "category": "기타",
-      "id": "16f2884d390ac7bdd868"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233639",
-      "publishedAt": "2026-11-30T01:28:00.000Z",
-      "category": "기타",
-      "id": "2d201a831b66b7af68cd"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[속보] 신화통신 \"김정은, 중국 국빈 방문 예정\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233638",
-      "publishedAt": "2026-11-30T01:05:00.000Z",
-      "category": "국제",
-      "id": "bf51a6d05a21352b6757"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "'당원권 2년 정지' 최민희 \"정치적 사형선고 받은 상태\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233636",
-      "publishedAt": "2026-11-30T00:59:00.000Z",
-      "category": "정치",
-      "id": "da2cf89f6d2bbaf875cc"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "10월 생산, 1년 만에 최대폭↓…소비·투자까지 '트리플 감소'",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233635",
-      "publishedAt": "2026-11-30T00:51:00.000Z",
-      "category": "기타",
-      "id": "badf70ff5779fa13f4c0"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "트럼프 \"젠슨 황은 애국자…우리의 '천재' 보호하고 싶다\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233634",
-      "publishedAt": "2026-11-30T00:50:00.000Z",
-      "category": "국제",
-      "id": "aba373cee8e3ccc25906"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[속보] 이용철 신임 법무 \"공소취소, 법·원칙따라 검사들이 처리할것\"",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233633",
-      "publishedAt": "2026-11-30T00:47:00.000Z",
-      "category": "기타",
-      "id": "4a21a95309f7087dcfb1"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "코스피, 장중 '5천피' 탈환…2%대 상승",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233632",
-      "publishedAt": "2026-11-30T00:35:00.000Z",
-      "category": "기타",
-      "id": "70099878c55149c95278"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "신상훈, 생애 첫 KPGA '제네시스 대상' 수상…TOP10 피니시상까지 2관왕",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5233630",
-      "publishedAt": "2026-11-30T00:02:00.000Z",
-      "category": "기타",
-      "id": "19e7e26cb008f4c8059f"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "증안펀드 가동할까…금융위, 오늘 시장 안정 긴급회의",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233626",
-      "publishedAt": "2026-11-29T23:56:00.000Z",
-      "category": "기타",
-      "id": "35b09d43c463da683a3e"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "직장 내 괴롭힘 증거 만년필 녹음기로 잡으려던 30대…선고 유예",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233625",
-      "publishedAt": "2026-11-29T23:53:00.000Z",
-      "category": "기타",
-      "id": "9a9b9b51920632814c14"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "신협, '2026 사회연대금융 성과공유회' 개최…우수조합 시상",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233624",
-      "publishedAt": "2026-11-29T23:51:00.000Z",
-      "category": "사회",
-      "id": "eeda48522394407a301a"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "이 대통령 지지율 36.3%…3주 만에 하락전환 [리얼미터]",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233623",
-      "publishedAt": "2026-11-29T23:51:00.000Z",
-      "category": "정치",
-      "id": "6288b3db60170d88e580"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "\"우리쌀·우리술 세계로\"…'K-라이스페스타' 개최",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233622",
-      "publishedAt": "2026-11-29T23:45:00.000Z",
-      "category": "국제",
-      "id": "21f1153d3ef2f043e042"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "젠슨황 증언 벼르는 美의회 대중 매파…與의원 \"황, 신뢰 없어\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130004100071",
-      "publishedAt": "2026-11-29T21:21:34.000Z",
-      "category": "정치",
-      "id": "ddc5c1a2bf731ad6f492"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "충북 가끔 구름 많음…낮 최고 18도",
-      "url": "https://www.yna.co.kr/view/AKR20261130005300064",
-      "publishedAt": "2026-11-29T21:18:28.000Z",
-      "category": "기타",
-      "id": "2835e52c33a1878ee9ce"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "◇내일의 경기(1일)",
-      "url": "https://www.yna.co.kr/view/AKR20261128014152007",
-      "publishedAt": "2026-11-29T21:15:14.000Z",
-      "category": "기타",
-      "id": "4cddc20751aecdf59755"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "◇오늘의 경기(30일)",
-      "url": "https://www.yna.co.kr/view/AKR20261128014151007",
-      "publishedAt": "2026-11-29T21:15:11.000Z",
-      "category": "기타",
-      "id": "87f62a3b2cfb7a7bd56c"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "대구·경북 대체로 맑고 일교차 커…낮 최고 12∼19도",
-      "url": "https://www.yna.co.kr/view/AKR20261130004900053",
-      "publishedAt": "2026-11-29T21:14:32.000Z",
-      "category": "기타",
-      "id": "79c9066a7cab74827120"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "전북 구름 많다가 맑아져…낮 기온 14∼20도 포근",
-      "url": "https://www.yna.co.kr/view/AKR20261130004800055",
-      "publishedAt": "2026-11-29T21:14:04.000Z",
-      "category": "기타",
-      "id": "392deb43812dad506693"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "부산·울산·경남 낮밤 기온차 커…낮 최고 19도",
-      "url": "https://www.yna.co.kr/view/AKR20261130004400052",
-      "publishedAt": "2026-11-29T21:13:22.000Z",
-      "category": "기타",
-      "id": "3cc51421871d3fc0ca6a"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
-      "url": "https://www.yna.co.kr/view/AKR20261129026800002",
-      "publishedAt": "2026-11-29T21:13:01.000Z",
-      "category": "경제",
-      "id": "94a5eb76c9d06c198e16"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "일본 원정 '스시자로' 열풍…비만약 건보 급여화 논의 주목",
-      "url": "https://www.yna.co.kr/view/AKR20261129034700530",
-      "publishedAt": "2026-11-29T21:11:01.000Z",
-      "category": "국제",
-      "id": "c7a1cbc54b7c735809eb"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "농림어업 취업자 9년 만에 최소…20·30대만 늘었다",
-      "url": "https://www.yna.co.kr/view/AKR20261129019500002",
-      "publishedAt": "2026-11-29T21:07:01.000Z",
-      "category": "기타",
-      "id": "99ee05d8c09b7b3aefba"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "대전·세종·충남 가끔 구름…낮 최고 18도",
-      "url": "https://www.yna.co.kr/view/AKR20261130004300063",
-      "publishedAt": "2026-11-29T21:06:32.000Z",
-      "category": "기타",
-      "id": "a03155dd64c898f8d2cf"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[코스피·코스닥 전 거래일(27일) 주요공시]",
-      "url": "https://www.yna.co.kr/view/AKR20261127159800008",
-      "publishedAt": "2026-11-29T21:05:01.000Z",
-      "category": "기타",
-      "id": "5489c530155023531f67"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "하천·계곡 불법시설 정비·편의시설 조성에 특교세 110억",
-      "url": "https://www.yna.co.kr/view/AKR20261129029600530",
-      "publishedAt": "2026-11-29T21:05:01.000Z",
-      "category": "기타",
-      "id": "af53991d580434a4e4e4"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "제주 구름 많은 날씨…낮 최고기온 19∼21도",
-      "url": "https://www.yna.co.kr/view/AKR20261130004200056",
-      "publishedAt": "2026-11-29T21:04:57.000Z",
-      "category": "기타",
-      "id": "5dca3add550573b521a7"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "내년 상반기 세종 이전기관 입지 윤곽…원안위만 반곡동행",
-      "url": "https://www.yna.co.kr/view/AKR20261129031100530",
-      "publishedAt": "2026-11-29T21:01:01.000Z",
-      "category": "기타",
-      "id": "47ed477160c6ce657c7f"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "해외 공항에 K-푸드 '황금 상권' 구축…\"집객력·소비력 갖춰\"",
-      "url": "https://www.yna.co.kr/view/AKR20261129052100030",
-      "publishedAt": "2026-11-29T21:01:00.000Z",
-      "category": "국제",
-      "id": "74d433eadad967289a53"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "자살자 감소 추세…복지부, 자살예방 담당 공무원 포상",
-      "url": "https://www.yna.co.kr/view/AKR20261127149100530",
-      "publishedAt": "2026-11-29T21:00:12.000Z",
-      "category": "사회",
-      "id": "2d7fefd6b24dcf99e6e4"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "성평등고용 우수기업·기관 11곳 정부포상…국토연구원 총리표창",
-      "url": "https://www.yna.co.kr/view/AKR20261127157000530",
-      "publishedAt": "2026-11-29T21:00:12.000Z",
-      "category": "정치",
-      "id": "b39aa71a443d1a640983"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[게시판] 금감원, 내달 회계기준 제·개정 설명회",
-      "url": "https://www.yna.co.kr/view/AKR20261128054000002",
-      "publishedAt": "2026-11-29T21:00:11.000Z",
-      "category": "기타",
-      "id": "784cc8dc56c7c3b85a40"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "연구실 벗어나 시장으로…정부, 수요 중심 R&D로 전환",
-      "url": "https://www.yna.co.kr/view/AKR20261129027500003",
-      "publishedAt": "2026-11-29T21:00:10.000Z",
-      "category": "정치",
-      "id": "f54fa22f55afd3da859c"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[게시판] 국토부, 내달 7일 세종서 제7차 공항개발 종합계획 공청회",
-      "url": "https://www.yna.co.kr/view/AKR20261129028300003",
-      "publishedAt": "2026-11-29T21:00:10.000Z",
-      "category": "기타",
-      "id": "82d6f76c74573483f882"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[게시판] 산업부, 통상법무정책 제12호 발간",
-      "url": "https://www.yna.co.kr/view/AKR20261129028400003",
-      "publishedAt": "2026-11-29T21:00:09.000Z",
-      "category": "정치",
-      "id": "f684f017e464cd5190d0"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "AI로 배움부터 취업·보호까지…기업 AI 사회공헌 키워드 '리드'",
-      "url": "https://www.yna.co.kr/view/AKR20261129027300003",
-      "publishedAt": "2026-11-29T21:00:09.000Z",
-      "category": "경제",
-      "id": "1f60a7d47cd93333950c"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "한국 통상 경험 아세안과 공유…제1차 통상아카데미 닷새간 열려",
-      "url": "https://www.yna.co.kr/view/AKR20261129028700003",
-      "publishedAt": "2026-11-29T21:00:08.000Z",
-      "category": "기타",
-      "id": "0bc26e0de5ebab1f224d"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "한국무역협회 국제 콘퍼런스…수출 1조달러 이후 전략 논의",
-      "url": "https://www.yna.co.kr/view/AKR20261129029200003",
-      "publishedAt": "2026-11-29T21:00:07.000Z",
-      "category": "경제",
-      "id": "062434c122f23ad270ba"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서울시, 용산 등 글로벌 투자유치…4천800억원 호텔 투자협약",
-      "url": "https://www.yna.co.kr/view/AKR20261129030600004",
-      "publishedAt": "2026-11-29T21:00:07.000Z",
-      "category": "기타",
-      "id": "d32c91f7b555f9868f01"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서울시, 다자녀 가족 100가구 프로배구 경기 무료 초청",
-      "url": "https://www.yna.co.kr/view/AKR20261129031000004",
-      "publishedAt": "2026-11-29T21:00:06.000Z",
-      "category": "기타",
-      "id": "c0d2097efbd7169828bd"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서울시, 1인가구 지원사업 수기 공모전…159편 접수",
-      "url": "https://www.yna.co.kr/view/AKR20261129031400004",
-      "publishedAt": "2026-11-29T21:00:06.000Z",
-      "category": "기타",
-      "id": "15d05a87ae897b8d5ca2"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "독립운동 알린 美통신원 테일러의 응접실로…딜쿠샤 기념전",
-      "url": "https://www.yna.co.kr/view/AKR20261129031800004",
-      "publishedAt": "2026-11-29T21:00:05.000Z",
-      "category": "기타",
-      "id": "3f3092d8f3360f5c12b4"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "\"첫눈 앞에선 누구나 설레는 아이처럼\"…서울꿈새김판 새단장",
-      "url": "https://www.yna.co.kr/view/AKR20261129032100004",
-      "publishedAt": "2026-11-29T21:00:04.000Z",
-      "category": "기타",
-      "id": "fafeab20fe2600eedd3c"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "1∼10월 서울 주택 인허가 44% 증가…전국은 12% 감소",
-      "url": "https://www.yna.co.kr/view/AKR20261129043600003",
-      "publishedAt": "2026-11-29T21:00:04.000Z",
-      "category": "기타",
-      "id": "06cc47aece4e62678f5d"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "직원 4대 보험료 회삿돈으로 쓴 대표…대법 \"횡령 성립 가능\"",
-      "url": "https://www.yna.co.kr/view/AKR20261129046500004",
-      "publishedAt": "2026-11-29T21:00:03.000Z",
-      "category": "기타",
-      "id": "e2652eb9e40f24b4627f"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "3분기 은행 자본건전성 개선…보통주자본비율 13.87%",
-      "url": "https://www.yna.co.kr/view/AKR20261129050600002",
-      "publishedAt": "2026-11-29T21:00:02.000Z",
-      "category": "경제",
-      "id": "82f9e037210e4ec13d46"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "롯데마트 토이저러스, '핑크퐁' IP 특화 상설 매장 개장",
-      "url": "https://www.yna.co.kr/view/AKR20261129040200030",
-      "publishedAt": "2026-11-29T21:00:02.000Z",
-      "category": "기타",
-      "id": "e82d843043b9fb21e578"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "신세계百, 사내 관현악단 '필하모닉 오케스트라' 첫 정기연주회",
-      "url": "https://www.yna.co.kr/view/AKR20261129042100030",
-      "publishedAt": "2026-11-29T21:00:01.000Z",
-      "category": "국제",
-      "id": "9215b34c3e1b973affe8"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "롯데멤버스, 롯데모바일상품권 앱 통합…서비스 연계 강화",
-      "url": "https://www.yna.co.kr/view/AKR20261129042500030",
-      "publishedAt": "2026-11-29T21:00:01.000Z",
-      "category": "기타",
-      "id": "05109ba997316606f2cd"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "기준금리 인상에 은행 예금금리 줄인상…연 4%대 속속 등장",
-      "url": "https://www.yna.co.kr/view/AKR20261128052700002",
-      "publishedAt": "2026-11-29T20:55:01.000Z",
-      "category": "경제",
-      "id": "84f7c976e04063be79f1"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "'헌법재판관 미임명' 한덕수 1심 선고…남경주 참여재판 결론도",
-      "url": "https://www.yna.co.kr/view/AKR20261129050300004",
-      "publishedAt": "2026-11-29T20:55:00.000Z",
-      "category": "기타",
-      "id": "4ed8cad5efb409e494be"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서울시, 격무·기피 민원담당 공무원에도 승진 가산점 부여",
-      "url": "https://www.yna.co.kr/view/AKR20261126169900004",
-      "publishedAt": "2026-11-29T20:50:00.000Z",
-      "category": "기타",
-      "id": "c986ac232fac3030516b"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "낮부터 기온 올라 '포근'…경기·강원 빗방울",
-      "url": "https://www.yna.co.kr/view/AKR20261130002500034",
-      "publishedAt": "2026-11-29T20:33:40.000Z",
-      "category": "기타",
-      "id": "49085cf8ab204ac25dc0"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "여야 의원들 1박2일 방일…일한의원연맹 주최 합동총회 참석",
-      "url": "https://www.yna.co.kr/view/AKR20261129031300001",
-      "publishedAt": "2026-11-29T20:30:01.000Z",
-      "category": "정치",
-      "id": "82a380eeb0f0657d2206"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "'조희대 탄핵추진'에 공동 입장 나오나…오늘 전국법관대표회의",
-      "url": "https://www.yna.co.kr/view/AKR20261129054900004",
-      "publishedAt": "2026-11-29T20:30:00.000Z",
-      "category": "기타",
-      "id": "f7d1b24de8749966631c"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "이스라엘 \"'하마스 무장해제' 국제안정화군 가자지구 진입 허용\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130002400079",
-      "publishedAt": "2026-11-29T20:24:28.000Z",
-      "category": "국제",
-      "id": "36caa51b834a7a68fd1d"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "美SAT 시행기관, 해킹에 일부 개인정보 노출…AI 이용 공격 정황",
-      "url": "https://www.yna.co.kr/view/AKR20261130002300071",
-      "publishedAt": "2026-11-29T20:12:13.000Z",
-      "category": "기타",
-      "id": "7d4fa8793f7839cb8950"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "美텍사스 '블루스테이트' 되자 공화 지지자들 타주로 이사 고민",
-      "url": "https://www.yna.co.kr/view/AKR20261130002000075",
-      "publishedAt": "2026-11-29T20:04:43.000Z",
-      "category": "기타",
-      "id": "7904e814f26ed8772d4b"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "김민석, 천안서 반도체 소부장 기업 간담회 개최",
-      "url": "https://www.yna.co.kr/view/AKR20261129040500001",
-      "publishedAt": "2026-11-29T20:00:03.000Z",
-      "category": "경제",
-      "id": "cc6df3c3dd57ce0a4018"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "후티 반군 \"사우디 제2 도시 제다 등 5곳 정밀 타격\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130001900079",
-      "publishedAt": "2026-11-29T19:48:29.000Z",
-      "category": "기타",
-      "id": "86a6e62f0950d0c26e3b"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "\"스페인 총선, 보수·극우 연합 과반 가능성\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130001551082",
-      "publishedAt": "2026-11-29T19:44:50.000Z",
-      "category": "기타",
-      "id": "a1bd509c795f4dc6d7ae"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "트럼프 '마가운동'의 미래는…\"선거참패 후 공화당 내전 직면\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130001600071",
-      "publishedAt": "2026-11-29T19:33:26.000Z",
-      "category": "정치",
-      "id": "3b667a34c69760099199"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[속보] \"스페인 극우당 최대 48석\"…보수·극우 연합 과반 가능성",
-      "url": "https://www.yna.co.kr/view/AKR20261130001700082",
-      "publishedAt": "2026-11-29T19:14:51.000Z",
-      "category": "기타",
-      "id": "1c267f1cf75d682b7e6f"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[속보] \"스페인 총선 집권 사회당 최대 124석, 보수 국민당 최대 134석\"",
-      "url": "https://www.yna.co.kr/view/AKR20261130001500082",
-      "publishedAt": "2026-11-29T19:11:37.000Z",
-      "category": "사회",
-      "id": "feb83f7ea61f8cfa1346"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "이스라엘, '팔레스타인 테러범 사형 의무화' 개정법 첫 적용",
-      "url": "https://www.yna.co.kr/view/AKR20261130001400079",
-      "publishedAt": "2026-11-29T18:27:13.000Z",
-      "category": "기타",
-      "id": "6e77e8e16315a3264337"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "한국 '커닝논란' 촉발 스마트안경, 美기업·공공기관서도 골머리",
-      "url": "https://www.yna.co.kr/view/AKR20261130001300071",
-      "publishedAt": "2026-11-29T18:12:26.000Z",
-      "category": "경제",
-      "id": "7c46ca03fe4d81a73a24"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "[신간] 교육과 도시를 바꾸는 두 가지 시선…전설 박사 신간 2권 출간",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00013&news_seq_no=5233573",
-      "publishedAt": "2026-11-29T18:09:00.000Z",
-      "category": "사회",
-      "id": "8912afcfd55e621f6c95"
-    },
-    {
-      "sourceId": "mbn",
-      "sourceName": "MBN",
-      "title": "김성일 작가 반세기 문학·신앙 여정 조명…아카이브전 ‘하.마.드’ 개막",
-      "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00007&news_seq_no=5233572",
-      "publishedAt": "2026-11-29T18:03:00.000Z",
-      "category": "기타",
-      "id": "e282586dedf30050fc68"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "네타냐후·아이젠코트, '총리 윤번제' 연정 담판…\"합의 불발\"(종합2보)",
-      "url": "https://www.yna.co.kr/view/AKR20261129048652079",
-      "publishedAt": "2026-11-29T17:24:51.000Z",
-      "category": "기타",
-      "id": "b927b47a6517af0cb137"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "중간선거 참패 한달…트럼프, 정책 전환 없이 마이웨이 고수",
-      "url": "https://www.yna.co.kr/view/AKR20261130000700071",
-      "publishedAt": "2026-11-29T16:28:47.000Z",
-      "category": "정치",
-      "id": "77713e8223e470e5653b"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "중립국 스위스 무기수출 규제 완화…국민투표 통과(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261129057251082",
-      "publishedAt": "2026-11-29T16:13:52.000Z",
-      "category": "경제",
-      "id": "c14d9a0975454f59b30f"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[르포] \"이번엔 바꿔야\" \"극우 안돼\" 스페인 엇갈린 민심",
-      "url": "https://www.yna.co.kr/view/AKR20261130000400085",
-      "publishedAt": "2026-11-29T15:47:11.000Z",
-      "category": "기타",
-      "id": "cd57b75ef9a0ec250b83"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "'AI' 대신 'SI' 쓰자는 트럼프, 美증권거래위 통해 기업 압박",
-      "url": "https://www.yna.co.kr/view/AKR20261130000600071",
-      "publishedAt": "2026-11-29T15:43:30.000Z",
-      "category": "경제",
-      "id": "4ee264c4a1be1784edb8"
     }
   ],
   "stories": [
     {
-      "title": "與, 법관대표 '曺 탄핵 반대'에 \"조직논리만 내세운 자기변론\"",
-      "category": "기타",
-      "latestAt": "2026-11-30T12:57:08.000Z",
+      "title": "'김정은 첫 국빈 방중' 베이징 긴장감…경찰력 늘리고 검문 강화",
+      "category": "사회",
+      "latestAt": "2026-12-01T03:59:43.000Z",
       "sourceCount": 2,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
           "sourceId": "yonhap",
           "sourceName": "연합뉴스",
-          "title": "與, 법관대표 '曺 탄핵 반대'에 \"조직논리만 내세운 자기변론\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130173400001",
-          "publishedAt": "2026-11-30T12:57:08.000Z",
+          "title": "'김정은 첫 국빈 방중' 베이징 긴장감…경찰력 늘리고 검문 강화",
+          "url": "https://www.yna.co.kr/view/AKR20261201102700083",
+          "publishedAt": "2026-12-01T03:59:43.000Z",
+          "category": "사회",
+          "id": "15fd433c8bf281d8fa93"
+        },
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "김정은 방중에 곳곳 바리케이드 …벌써부터 통제 강화된 베이징",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5233798",
+          "publishedAt": "2026-11-30T09:23:00.000Z",
           "category": "기타",
-          "id": "a5c34caef3cd6ec9f3af"
+          "id": "bfed0e8f92be5c2b98dc"
+        }
+      ],
+      "id": "65ce30b00e79cc"
+    },
+    {
+      "title": "이임성 조작기소 특검 \"원칙대로, 공정하게 명경지수 자세로 임할 것\"",
+      "category": "기타",
+      "latestAt": "2026-12-01T03:18:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 6,
+      "articles": [
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "이임성 조작기소 특검 \"원칙대로, 공정하게 명경지수 자세로 임할 것\"",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233913",
+          "publishedAt": "2026-12-01T03:18:00.000Z",
+          "category": "기타",
+          "id": "993db0240b04bcbd061c"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "李대통령, 조작기소 특검에 '與 추천' 이임성 임명",
+          "url": "https://www.yna.co.kr/view/AKR20261130165251001",
+          "publishedAt": "2026-11-30T09:57:12.000Z",
+          "category": "정치",
+          "id": "797cd77c98e8a6223594"
+        },
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "[속보] 이 대통령, 조작기소 특검에 '민주당 추천' 이임성 임명",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233803",
+          "publishedAt": "2026-11-30T09:57:00.000Z",
+          "category": "정치",
+          "id": "7fa316b41a947a805822"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "[속보] 李대통령, 조작기소 특검에 '與 추천' 이임성 임명",
+          "url": "https://www.yna.co.kr/view/AKR20261130165200001",
+          "publishedAt": "2026-11-30T09:52:41.000Z",
+          "category": "정치",
+          "id": "559e24f72278b57c8623"
+        },
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "이 대통령, '조작기소 특검' 이임성 임명…이해충돌 논란에도 직접 선택",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233793",
+          "publishedAt": "2026-11-30T09:12:00.000Z",
+          "category": "정치",
+          "id": "bc21571cb24fef5e1bdc"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "靑 \"李대통령, 오늘 종합적 내용 검토해 조작기소 특검 임명\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130075700001",
+          "publishedAt": "2026-11-30T02:34:26.000Z",
+          "category": "정치",
+          "id": "7303632abf91bfc94ad0"
+        }
+      ],
+      "id": "2d775881e559ad"
+    },
+    {
+      "title": "법관회의 '탄핵 반대'에…여 \"제 식구 감싸기\" vs 야 \"작지만 큰 용기\"",
+      "category": "기타",
+      "latestAt": "2026-12-01T01:49:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "articles": [
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "법관회의 '탄핵 반대'에…여 \"제 식구 감싸기\" vs 야 \"작지만 큰 용기\"",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233900",
+          "publishedAt": "2026-12-01T01:49:00.000Z",
+          "category": "기타",
+          "id": "4becaf4f7945d065bd74"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수…대통령 재판재개해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130171800001",
+          "publishedAt": "2026-11-30T12:30:47.000Z",
+          "category": "정치",
+          "id": "48a53f6bafae8c232496"
+        },
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "법관들 '탄핵 반대' 움직임에…민주 \"싸우자는 거냐\" vs 국힘 \"사법부 행동하라\"",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233784",
+          "publishedAt": "2026-11-30T09:05:00.000Z",
+          "category": "기타",
+          "id": "ef574f8cb1944dad17e8"
+        }
+      ],
+      "id": "d41c96f12537ff"
+    },
+    {
+      "title": "[알고보면] '제자 성폭행' 남경주 1심 징역 1년 6개월…탄원서 제출한 동료 배우들 [아침&매일경제]",
+      "category": "경제",
+      "latestAt": "2026-12-01T01:41:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 3,
+      "articles": [
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "[알고보면] '제자 성폭행' 남경주 1심 징역 1년 6개월…탄원서 제출한 동료 배우들 [아침&매일경제]",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233896",
+          "publishedAt": "2026-12-01T01:41:00.000Z",
+          "category": "경제",
+          "id": "1ea56c3a83775c973903"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "'제자 성폭행 혐의' 남경주에 징역 5년 구형…\"위력으로 간음\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130170500004",
+          "publishedAt": "2026-11-30T11:13:34.000Z",
+          "category": "기타",
+          "id": "750651163177b757ca25"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "[속보] 공소청, '제자 성폭행 혐의' 남경주에 징역 5년 구형",
+          "url": "https://www.yna.co.kr/view/AKR20261130170200004",
+          "publishedAt": "2026-11-30T10:52:00.000Z",
+          "category": "기타",
+          "id": "7108302df3111dd178ac"
+        }
+      ],
+      "id": "c6dd5a2b0b550f"
+    },
+    {
+      "title": "김민석 \"조희대 탄핵소추안, 거의 정리된 단계\"",
+      "category": "기타",
+      "latestAt": "2026-12-01T01:11:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 5,
+      "articles": [
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "김민석 \"조희대 탄핵소추안, 거의 정리된 단계\"",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233887",
+          "publishedAt": "2026-12-01T01:11:00.000Z",
+          "category": "기타",
+          "id": "d6b74f6fb9c4e6fb9a13"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "'조희대 탄핵' 강경 비판한 법관대표들…사법부 집단행동 번지나",
+          "url": "https://www.yna.co.kr/view/AKR20261130174100004",
+          "publishedAt": "2026-11-30T13:07:41.000Z",
+          "category": "기타",
+          "id": "73e71bab8b233a976b17"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "법관대표들, 조희대 탄핵 공동 규탄…\"재판독립 뿌리째 흔들어\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261130170051004",
+          "publishedAt": "2026-11-30T11:20:23.000Z",
+          "category": "기타",
+          "id": "2f6d80a052d988c60a68"
         },
         {
           "sourceId": "mbn",
@@ -2215,7 +2399,35 @@
           "id": "cabc62aeb454c4098894"
         }
       ],
-      "id": "749d876edae70a"
+      "id": "ec77e5988e4e97"
+    },
+    {
+      "title": "강이슬, 최연소·최소 경기 3점 슛 900개 '새 이정표'…우리은행 4연패 탈출",
+      "category": "경제",
+      "latestAt": "2026-11-30T23:38:00.000Z",
+      "sourceCount": 2,
+      "articleCount": 2,
+      "articles": [
+        {
+          "sourceId": "mbn",
+          "sourceName": "MBN",
+          "title": "강이슬, 최연소·최소 경기 3점 슛 900개 '새 이정표'…우리은행 4연패 탈출",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00011&news_seq_no=5233872",
+          "publishedAt": "2026-11-30T23:38:00.000Z",
+          "category": "경제",
+          "id": "109fd86ff33229f6bd44"
+        },
+        {
+          "sourceId": "yonhap",
+          "sourceName": "연합뉴스",
+          "title": "강이슬, 최연소·최소경기 3점 슛 900개…우리은행 4연패 탈출",
+          "url": "https://www.yna.co.kr/view/AKR20261130172300007",
+          "publishedAt": "2026-11-30T12:07:16.000Z",
+          "category": "경제",
+          "id": "fb246e65e350f4d8e031"
+        }
+      ],
+      "id": "624633151b69e8"
     },
     {
       "title": "트럼프 \"이스라엘, 새 정부 구성전까지 이란 공격안돼\"(종합)",
@@ -2292,34 +2504,6 @@
       "id": "505e32150dc9d3"
     },
     {
-      "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수…대통령 재판재개해야\"",
-      "category": "정치",
-      "latestAt": "2026-11-30T12:30:47.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "국힘 \"'부당탄핵 반대' 법관 용기에 박수…대통령 재판재개해야\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130171800001",
-          "publishedAt": "2026-11-30T12:30:47.000Z",
-          "category": "정치",
-          "id": "48a53f6bafae8c232496"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "법관들 '탄핵 반대' 움직임에…민주 \"싸우자는 거냐\" vs 국힘 \"사법부 행동하라\"",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233784",
-          "publishedAt": "2026-11-30T09:05:00.000Z",
-          "category": "기타",
-          "id": "ef574f8cb1944dad17e8"
-        }
-      ],
-      "id": "35251728f8b1ee"
-    },
-    {
       "title": "73만 명 이름·주소·전화번호 털렸다…인터넷우체국 해킹 피해 확산",
       "category": "기타",
       "latestAt": "2026-11-30T11:55:00.000Z",
@@ -2379,7 +2563,7 @@
       "category": "기타",
       "latestAt": "2026-11-30T11:21:09.000Z",
       "sourceCount": 2,
-      "articleCount": 3,
+      "articleCount": 2,
       "articles": [
         {
           "sourceId": "yonhap",
@@ -2398,25 +2582,16 @@
           "publishedAt": "2026-11-30T09:39:00.000Z",
           "category": "기타",
           "id": "9692d1de1b6c660d1b65"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "'헌법재판관 미임명' 한덕수 1심 선고…남경주 참여재판 결론도",
-          "url": "https://www.yna.co.kr/view/AKR20261129050300004",
-          "publishedAt": "2026-11-29T20:55:00.000Z",
-          "category": "기타",
-          "id": "4ed8cad5efb409e494be"
         }
       ],
-      "id": "8743fc1ed92556"
+      "id": "6af482bd7a9ed3"
     },
     {
       "title": "'조작기소 특검'에 검찰 출신 이임성…이 대통령 관련 의혹도 수사",
       "category": "정치",
       "latestAt": "2026-11-30T10:52:00.000Z",
       "sourceCount": 2,
-      "articleCount": 7,
+      "articleCount": 2,
       "articles": [
         {
           "sourceId": "mbn",
@@ -2435,184 +2610,9 @@
           "publishedAt": "2026-11-30T10:24:42.000Z",
           "category": "정치",
           "id": "0f45577f6e473abe09f6"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "李대통령, 조작기소 특검에 '與 추천' 이임성 임명",
-          "url": "https://www.yna.co.kr/view/AKR20261130165251001",
-          "publishedAt": "2026-11-30T09:57:12.000Z",
-          "category": "정치",
-          "id": "797cd77c98e8a6223594"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "[속보] 이 대통령, 조작기소 특검에 '민주당 추천' 이임성 임명",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233803",
-          "publishedAt": "2026-11-30T09:57:00.000Z",
-          "category": "정치",
-          "id": "7fa316b41a947a805822"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "[속보] 李대통령, 조작기소 특검에 '與 추천' 이임성 임명",
-          "url": "https://www.yna.co.kr/view/AKR20261130165200001",
-          "publishedAt": "2026-11-30T09:52:41.000Z",
-          "category": "정치",
-          "id": "559e24f72278b57c8623"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "이 대통령, '조작기소 특검' 이임성 임명…이해충돌 논란에도 직접 선택",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233793",
-          "publishedAt": "2026-11-30T09:12:00.000Z",
-          "category": "정치",
-          "id": "bc21571cb24fef5e1bdc"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "靑 \"李대통령, 오늘 종합적 내용 검토해 조작기소 특검 임명\"",
-          "url": "https://www.yna.co.kr/view/AKR20261130075700001",
-          "publishedAt": "2026-11-30T02:34:26.000Z",
-          "category": "정치",
-          "id": "7303632abf91bfc94ad0"
         }
       ],
-      "id": "d677e82a822b11"
-    },
-    {
-      "title": "[속보] 법관대표회의 9시간 반 만에 종료…곧 공동 입장 공개",
-      "category": "기타",
-      "latestAt": "2026-11-30T10:35:25.000Z",
-      "sourceCount": 2,
-      "articleCount": 3,
-      "articles": [
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "[속보] 법관대표회의 9시간 반 만에 종료…곧 공동 입장 공개",
-          "url": "https://www.yna.co.kr/view/AKR20261130168900004",
-          "publishedAt": "2026-11-30T10:35:25.000Z",
-          "category": "기타",
-          "id": "6cfa8109dcc607ebdae0"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "오늘 전국 법관 대표회의…'조희대 탄핵'에 공동 입장 나올지 주목 [아침&매일경제]",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233646",
-          "publishedAt": "2026-11-30T01:30:00.000Z",
-          "category": "경제",
-          "id": "e15e2733eb8800fe4ded"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "'조희대 탄핵추진'에 공동 입장 나오나…오늘 전국법관대표회의",
-          "url": "https://www.yna.co.kr/view/AKR20261129054900004",
-          "publishedAt": "2026-11-29T20:30:00.000Z",
-          "category": "기타",
-          "id": "f7d1b24de8749966631c"
-        }
-      ],
-      "id": "1af2602f889443"
-    },
-    {
-      "title": "김정은, 시진핑 초청으로 첫 국빈방중…6개월만에 정상회담(종합2보)",
-      "category": "기타",
-      "latestAt": "2026-11-30T02:27:23.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "김정은, 시진핑 초청으로 첫 국빈방중…6개월만에 정상회담(종합2보)",
-          "url": "https://www.yna.co.kr/view/AKR20261130054653083",
-          "publishedAt": "2026-11-30T02:27:23.000Z",
-          "category": "기타",
-          "id": "dd2af339ce3cf99cb1fb"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "북 김정은, 중국 '국빈 방문'한다…\"시진핑 초청\"",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233657",
-          "publishedAt": "2026-11-30T02:14:00.000Z",
-          "category": "국제",
-          "id": "0b0428b5cf9e19138141"
-        }
-      ],
-      "id": "cd5c7dff80035a"
-    },
-    {
-      "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
-      "category": "기타",
-      "latestAt": "2026-11-30T02:26:44.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "코스피, 증안펀드 기대감에 3%대 강세…3거래일 연속 상승",
-          "url": "https://www.yna.co.kr/view/AKR20261130077500008",
-          "publishedAt": "2026-11-30T02:26:44.000Z",
-          "category": "기타",
-          "id": "c8b5b3805744c812730f"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "코스피, 장중 '5천피' 탈환…2%대 상승",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233632",
-          "publishedAt": "2026-11-30T00:35:00.000Z",
-          "category": "기타",
-          "id": "70099878c55149c95278"
-        }
-      ],
-      "id": "538b4aaab4a5d7"
-    },
-    {
-      "title": "세종 한 중학교서 교직원 2명 흉기 피습…교사 1명은 심정지(종합)",
-      "category": "사회",
-      "latestAt": "2026-11-30T02:26:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 3,
-      "articles": [
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "세종 한 중학교서 교직원 2명 흉기 피습…교사 1명은 심정지(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261130066451063",
-          "publishedAt": "2026-11-30T02:26:00.000Z",
-          "category": "사회",
-          "id": "79bf342bf6ff3c83c4d1"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "세종 중학교서 흉기 난동…교직원 등 3명 부상",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233650",
-          "publishedAt": "2026-11-30T01:46:00.000Z",
-          "category": "사회",
-          "id": "f2c10b7f4bef2ca72755"
-        },
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233648",
-          "publishedAt": "2026-11-30T01:42:00.000Z",
-          "category": "사회",
-          "id": "0e4d415ae5da33648bb5"
-        }
-      ],
-      "id": "a46346cfd88d6e"
+      "id": "16d49bcc90feca"
     }
   ]
 }
