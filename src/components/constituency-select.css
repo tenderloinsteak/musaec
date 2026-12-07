@@ -1,0 +1,43 @@
+.constituency-picker {
+  border-top: var(--border-width) solid var(--fine-line);
+  margin-top: 1rem;
+  padding-top: .75rem;
+}
+
+.constituency-picker legend span {
+  color: var(--secondary);
+  font-size: .75rem;
+  font-weight: 600;
+  margin-inline-start: .25rem;
+}
+
+.constituency-fields {
+  display: grid;
+  gap: .6rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+
+.constituency-picker .select-label {
+  color: var(--secondary);
+  font-size: .81rem;
+}
+
+.constituency-picker select:disabled {
+  background: var(--canvas);
+  color: var(--secondary);
+}
+
+.constituency-district {
+  margin-top: .6rem;
+}
+
+.constituency-selection {
+  color: var(--pine-dark);
+  font-size: .86rem;
+  font-weight: 700;
+}
+
+.constituency-selection:not(:empty) {
+  display: block;
+  margin-top: .65rem;
+}

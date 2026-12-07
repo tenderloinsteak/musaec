@@ -4,6 +4,7 @@ import { polls } from "@/data/polls";
 import type { BlindMatchResult, Evidence, OptionalProfile, PeerGroupComparison, SelfStance, SwipeAnswer, UsualPartyInterest } from "@/types/musaec";
 
 export type Answers = Record<number, SwipeAnswer>;
+export const minimumVoteComparisons = 4;
 const baseline = { PROGRESSIVE: 75, MODERATE: 50, CONSERVATIVE: 25, UNSURE: null };
 const means = (nums: number[]) => Math.round(nums.reduce((sum, n) => sum + n, 0) / nums.length);
 const flip = (value: "AGREE" | "DISAGREE") => value === "AGREE" ? "DISAGREE" : "AGREE";
@@ -50,9 +51,14 @@ export function evaluateBlindChoices(profile: OptionalProfile, selfStance: SelfS
       }];
     });
     return evidence.length ? [{ legislator, percent: rate(evidence), compared: evidence.length, evidence }] : [];
-  }).sort((a, b) => b.percent - a.percent || b.compared - a.compared ||
-    Number(local(b.legislator.constituency, profile.region)) - Number(local(a.legislator.constituency, profile.region)) ||
-    a.legislator.name.localeCompare(b.legislator.name, "ko")).slice(0, 3);
+  }).sort((a, b) => {
+    const aEligible = a.compared >= minimumVoteComparisons;
+    const bEligible = b.compared >= minimumVoteComparisons;
+    return Number(bEligible) - Number(aEligible) ||
+      (aEligible && bEligible ? b.percent - a.percent : 0) || b.compared - a.compared ||
+      Number(local(b.legislator.constituency, profile.region)) - Number(local(a.legislator.constituency, profile.region)) ||
+      a.legislator.name.localeCompare(b.legislator.name, "ko");
+  }).slice(0, 3);
 
   const parties = partyNames.map(party => {
     const evidence = officialPledgeVectors.filter(item => item.party === party).flatMap(({ cardId, stance, title, detail, url }) => {
@@ -74,14 +80,14 @@ export function evaluateBlindChoices(profile: OptionalProfile, selfStance: SelfS
       if (!pair || (answer !== "AGREE" && answer !== "DISAGREE")) return [];
       const [support, oppose] = pair;
       return [{ cardId: poll.cardId, support, oppose, choiceShare: answer === "AGREE" ? support : oppose,
-        date: poll.date, source: poll.source, url: poll.url }];
+        date: poll.date, source: poll.source, url: poll.url, question: poll.question }];
     }).sort((a, b) => a.choiceShare - b.choiceShare);
     return items.length ? [{ label, similarity: means(items.map(item => item.choiceShare)), items }] : [];
   });
   const tradeCard = answeredCards.find(card => card.axis === strongestAxis) ?? answeredCards[0];
-  const tradeOff = tradeCard ? (answers[tradeCard.id] === "AGREE" ?
-    { strength: tradeCard.pro, challenge: tradeCard.con } :
-    { strength: tradeCard.con, challenge: tradeCard.pro }) : null;
+  const tradeOff = tradeCard ? {
+    cardId: tradeCard.id, pro: tradeCard.pro, con: tradeCard.con,
+  } : null;
   const shareText = [`무색 MUSAEC · ${archetype}`, `블라인드 정책 ${answeredCards.length}장 응답`,
     `평소 성향 ${stanceLabels[selfStance]}${gap === null ? "" : ` · 비교 지표 차이 ${gap}점`}`,
     ...answeredCards.map(card => `${card.category} · ${answerLabels[answers[card.id]]}`)].join("\n");

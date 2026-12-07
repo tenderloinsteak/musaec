@@ -1,0 +1,424 @@
+.poll-watch .poll-report-hero {
+  padding: .4rem 0 .95rem;
+  border-bottom: 0;
+}
+
+.poll-watch .poll-report-hero h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 4.4vw, 3rem);
+  letter-spacing: -.065em;
+}
+
+.poll-watch .poll-toc {
+  margin: 0;
+  border-block: var(--border-width) solid var(--line);
+  gap: 0 clamp(.6rem, 2.8vw, 2rem);
+}
+
+.poll-watch .poll-toc a {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: .35em;
+}
+
+.poll-watch .poll-toc a:hover {
+  text-decoration-color: currentColor;
+}
+
+.poll-watch .poll-report-section {
+  margin-top: .9rem;
+}
+
+.poll-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  margin-bottom: .85rem;
+}
+
+.poll-section-heading .section-description {
+  margin-bottom: 0;
+}
+
+.poll-party-selector {
+  flex: 0 1 14rem;
+  min-width: 0;
+}
+
+.poll-party-selector .select-label {
+  margin-bottom: .15rem;
+  font-size: .8rem;
+}
+
+.poll-chart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 1rem;
+}
+
+.poll-reading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  background: var(--pine-wash);
+  color: var(--pine-dark);
+  border-radius: var(--radius);
+  padding: clamp(.75rem, 2.4vw, 1.25rem);
+}
+
+.poll-reading p {
+  margin: 0;
+  font-size: .81rem;
+}
+
+.poll-reading-value strong {
+  font-size: clamp(2.25rem, 6.3vw, 4rem);
+  line-height: 1.18;
+  letter-spacing: -.055em;
+  font-variant-numeric: tabular-nums;
+}
+
+.poll-reading-value strong span {
+  font-size: .55em;
+}
+
+.poll-reading .poll-reading-party {
+  margin: .16rem 0 .35rem;
+  font-size: 1rem;
+  font-weight: 750;
+}
+
+.poll-reading .source {
+  margin-top: .14rem;
+}
+
+.poll-plot {
+  margin: 0;
+  min-width: 0;
+  padding: .6rem .65rem;
+  border: var(--border-width) solid var(--fine-line);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.poll-plot figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .15rem .6rem;
+  font-size: .95rem;
+  font-weight: 730;
+  margin-bottom: .4rem;
+}
+
+.poll-plot figcaption span,
+.poll-plot-dates {
+  color: var(--secondary);
+  font-size: .78rem;
+  font-weight: 500;
+}
+
+.poll-plot svg {
+  width: 100%;
+  max-height: 15rem;
+  fill: var(--secondary);
+}
+
+.poll-plot svg line {
+  stroke: var(--line);
+}
+
+.poll-plot svg circle {
+  fill: var(--pine-dark);
+  stroke: var(--surface);
+  stroke-width: .75;
+}
+
+.poll-plot svg polyline {
+  stroke: var(--pine);
+}
+
+.poll-plot-dates {
+  display: flex;
+  gap: .75rem;
+  justify-content: space-between;
+  margin-inline: 10% 3%;
+  font-variant-numeric: tabular-nums;
+}
+
+.poll-plot-dates span:last-child {
+  margin-left: auto;
+  text-align: end;
+}
+
+.poll-disclosure,
+.poll-archive-note {
+  margin-top: .75rem;
+}
+
+.poll-disclosure > summary,
+.poll-registration > summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+  min-height: 2.75rem;
+}
+
+.poll-disclosure > summary::-webkit-details-marker,
+.poll-registration > summary::-webkit-details-marker {
+  display: none;
+}
+
+.poll-disclosure > summary {
+  font-size: .9rem;
+  font-weight: 720;
+  padding-inline: .65rem;
+  border: var(--border-width) solid var(--line);
+  border-radius: .4rem;
+}
+
+.poll-disclosure[open] > summary,
+.poll-registration[open] > summary {
+  color: var(--pine-dark);
+}
+
+.poll-disclosure[open] > summary svg,
+.poll-registration[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.poll-disclosure > .table-responsive {
+  margin-top: .4rem;
+}
+
+.poll-watch .poll-history {
+  min-width: 0;
+}
+
+.poll-watch .poll-history tbody th {
+  background: transparent;
+  font-size: .85rem;
+  white-space: normal;
+}
+
+.poll-watch .poll-history small {
+  display: block;
+  font-weight: 400;
+}
+
+.poll-history a {
+  text-decoration: underline;
+}
+
+.poll-watch .poll-history .text-end {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.poll-archive-note {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .1rem 1rem;
+  border-top: var(--border-width) solid var(--fine-line);
+  color: var(--secondary);
+  font-size: .78rem;
+  padding-top: .55rem;
+}
+
+.poll-archive-note p { margin: 0; }
+
+.poll-watch .source {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  min-height: 2rem;
+}
+
+.poll-issue-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 1.2rem;
+}
+
+.poll-issue {
+  border-top: var(--border-width) solid var(--fine-line);
+  padding-top: .55rem;
+}
+
+.poll-issue h3 {
+  margin: 0;
+  font-size: .93rem;
+  font-weight: 740;
+}
+
+.poll-issue ol {
+  list-style: none;
+  margin: .4rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+.poll-issue-reading {
+  display: grid;
+  padding: .5rem .6rem;
+  background: var(--canvas);
+  border: var(--border-width) solid var(--fine-line);
+  border-radius: var(--radius);
+  color: var(--secondary);
+  font-size: .77rem;
+}
+
+.poll-issue-reading:hover { border-color: var(--pine); }
+
+.poll-issue-reading strong {
+  color: var(--ink);
+  font-size: 1.45rem;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+
+.poll-issue-source {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .2rem;
+  color: var(--pine-dark);
+  text-decoration: underline;
+}
+
+.poll-watch .poll-list li {
+  padding: 0;
+}
+
+.poll-registration > summary { padding: .6rem .15rem; }
+
+.poll-registration-meta {
+  margin: 0;
+  color: var(--secondary);
+  font-size: .78rem;
+}
+
+.poll-watch .poll-registration h3 {
+  margin: .13rem 0 0;
+  font-size: .92rem;
+  line-height: 1.5;
+}
+
+.poll-registration[open] {
+  padding-bottom: .55rem;
+}
+
+.poll-registration > dl {
+  padding: .5rem;
+  background: var(--canvas);
+}
+
+.poll-watch .poll-registration > dl {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.poll-method dl {
+  display: grid;
+  gap: .6rem;
+  margin: .6rem 0 0;
+  font-size: .86rem;
+}
+
+.poll-method dt { font-weight: 730; }
+
+.poll-method dd {
+  color: var(--secondary);
+  margin: .12rem 0 0;
+}
+
+@media (max-width: 43rem) {
+  .poll-chart-layout,
+  .poll-issue-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .55rem;
+  }
+
+  .poll-reading {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: .65rem;
+  }
+
+  .poll-reading-context {
+    border-inline-start: var(--border-width) solid var(--line);
+    padding-inline-start: .65rem;
+  }
+
+  .poll-reading-value strong {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+  }
+
+  .poll-watch .poll-registration > dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 32rem) {
+  .poll-section-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .poll-party-selector {
+    flex-basis: auto;
+  }
+
+  .poll-watch .poll-toc {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .poll-watch .poll-toc a {
+    min-height: 2.75rem;
+  }
+
+  .poll-watch .poll-history th,
+  .poll-watch .poll-history td {
+    padding-inline: .3rem;
+  }
+}
+
+.poll-reading .poll-reading-range {
+  border-top: var(--border-width) solid var(--line);
+  margin-top: .4rem;
+  padding-top: .4rem;
+  font-weight: 690;
+}
+
+.poll-issue-plot {
+  display: block;
+  width: 100%;
+  max-height: 9rem;
+  margin-top: .45rem;
+  fill: var(--secondary);
+}
+
+.poll-issue-plot line { stroke: var(--line); }
+.poll-issue-plot polyline { stroke: var(--pine); }
+.poll-issue-plot circle { fill: var(--pine-dark); }
+.poll-issue-plot .poll-point-target { fill: transparent; cursor: pointer; }
+.poll-issue-reading[data-highlight="true"] { border-color: var(--pine); }
+
+.poll-webhook > summary::after {
+  content: "+";
+  margin-left: auto;
+}
+
+.poll-webhook[open] > summary::after { content: "−"; }

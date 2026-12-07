@@ -1,3 +1,218 @@
 {
-  "briefs": []
+  "briefs": [
+    {
+      "id": "retirement-age",
+      "category": "정치",
+      "title": "정년 연장 협의가 멈춘 이유",
+      "policyTopic": "법정 정년을 65세까지 단계적으로 연장",
+      "summary": "정년 연장 특별위원회가 노사 협의를 재개했지만 합의에 이르지 못했어요. 정년 자체를 늘릴지, 퇴직한 뒤 다시 고용할지를 두고 의견이 갈렸어요.",
+      "facts": [
+        {
+          "text": "특별위원회는 11월 27일 약 10개월 만에 노사 회의를 열었어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127069252001"
+        },
+        {
+          "text": "지난 6월 특위가 제시한 중재안은 2029년 법정 정년을 61세로 높이고 이후 2년마다 한 살씩 올려 2037년 65세에 도달하는 방식이에요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127069252001"
+        }
+      ],
+      "positions": [
+        {
+          "speaker": "노동계",
+          "text": "퇴직 후 재고용으로 대체하기보다 법정 정년을 연장해야 한다는 입장이에요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127069252001"
+        },
+        {
+          "speaker": "경영계",
+          "text": "인건비와 청년 신규 채용에 미칠 영향을 고려해 퇴직 후 재고용을 중심으로 제도를 설계하자는 입장이에요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127069252001"
+        }
+      ],
+      "unknowns": [
+        {
+          "text": "법안에 어떤 정년과 재고용 기준을 담을지는 보도 시점에 확정되지 않았어요.",
+          "sources": [
+            {
+              "sourceName": "연합뉴스",
+              "sourceUrl": "https://www.yna.co.kr/view/AKR20261127069252001"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2026-11-27",
+      "eventDate": "2026-11-27",
+      "eventLabel": "노사 협의"
+    },
+    {
+      "id": "exam-device-check",
+      "category": "사회",
+      "title": "수능 스마트기기 적발, 31건에서 112건으로",
+      "policyTopic": "수능 시험장 입구에 금속탐지 검사를 도입",
+      "summary": "교육부가 국회에 보고한 2027학년도 수능 부정행위 적발은 474건이에요. 이 가운데 스마트기기 관련 적발은 112건이에요.",
+      "facts": [
+        {
+          "text": "11월 25일 집계 기준 전체 적발 건수는 전년 279건에서 474건으로 늘었어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127043051530"
+        },
+        {
+          "text": "MBN도 같은 교육부 보고를 인용해 스마트기기 관련 적발이 전년 31건에서 112건으로 늘었다고 전했어요.",
+          "sourceName": "MBN",
+          "sourceUrl": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233266"
+        }
+      ],
+      "positions": [
+        {
+          "speaker": "교육부",
+          "text": "시험장 입구에서 금속탐지기 등을 사용해 부정행위에 쓰일 수 있는 물품의 반입을 막는 방안을 추진해요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127043051530"
+        }
+      ],
+      "unknowns": [
+        {
+          "text": "적발 건수는 확인됐어요. 적발되지 않은 건수를 포함한 전체 부정행위 규모나 금속탐지 도입 효과는 이 자료로 판단하기 어려워요.",
+          "sources": [
+            {
+              "sourceName": "연합뉴스",
+              "sourceUrl": "https://www.yna.co.kr/view/AKR20261127043051530"
+            },
+            {
+              "sourceName": "MBN",
+              "sourceUrl": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233266"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2026-11-27",
+      "eventDate": "2026-11-27",
+      "eventLabel": "교육부 보고"
+    },
+    {
+      "id": "bank-local-investment",
+      "category": "경제",
+      "title": "은행 지역재투자 평가 기준은 어떻게 바뀌나요?",
+      "policyTopic": "은행 지역재투자 평가의 서민대출 배점 확대",
+      "summary": "금융위원회가 은행의 지역재투자 평가를 상대평가로 바꾸고 서민대출 배점을 15점에서 20점으로 높이기로 했어요.",
+      "facts": [
+        {
+          "text": "2026년도 평가는 국내은행 15곳과 상호저축은행 12곳의 전년도 자료를 사용했어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103500002"
+        },
+        {
+          "text": "지역재투자 평가는 수도권을 제외한 13개 시·도에서 금융회사의 자금 공급과 중소기업 지원, 서민대출 등을 살펴요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103500002"
+        }
+      ],
+      "positions": [
+        {
+          "speaker": "금융위원회",
+          "text": "은행권에 최우수 등급이 몰리는 현상을 줄이고 취약계층에 대한 자금 공급을 늘리려는 조치라고 설명했어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103500002"
+        }
+      ],
+      "unknowns": [
+        {
+          "text": "평가 기준을 바꾼 뒤 실제로 취약계층의 대출 접근성이 얼마나 개선될지는 확인되지 않았어요.",
+          "sources": [
+            {
+              "sourceName": "연합뉴스",
+              "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103500002"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2026-11-27",
+      "eventDate": "2026-11-27",
+      "eventLabel": "금융위 발표"
+    },
+    {
+      "id": "alliance-remarks",
+      "category": "국제",
+      "title": "주한 중국대사가 한미동맹에 대해 한 말",
+      "policyTopic": "한미동맹의 역할을 한반도 밖 지역 안보로 확대",
+      "summary": "다이빙 주한 중국대사가 기자간담회에서 한미동맹을 존중한다면서도 중국을 겨냥하는 방향으로 바뀌지 않길 바란다고 밝혔어요.",
+      "facts": [
+        {
+          "text": "연합뉴스와 MBN은 11월 26일 서울에서 열린 한중 기자간담회의 발언을 보도했어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127000851504"
+        },
+        {
+          "text": "MBN은 한국의 전략적 자율성을 언급한 대사의 발언을 전했어요.",
+          "sourceName": "MBN",
+          "sourceUrl": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233288"
+        }
+      ],
+      "positions": [
+        {
+          "speaker": "주한 중국대사",
+          "text": "동맹 현대화와 전략적 유연성이 중국을 겨냥하는 방향으로 이어질 수 있다는 우려를 표했어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127000851504"
+        }
+      ],
+      "unknowns": [
+        {
+          "text": "해당 발언은 중국 측 입장이에요. 이 발언만으로 한국과 미국이 합의한 동맹 운용 범위를 확인할 수 없어요.",
+          "sources": [
+            {
+              "sourceName": "연합뉴스",
+              "sourceUrl": "https://www.yna.co.kr/view/AKR20261127000851504"
+            },
+            {
+              "sourceName": "MBN",
+              "sourceUrl": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5233288"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2026-11-27",
+      "eventDate": "2026-11-26",
+      "eventLabel": "기자간담회"
+    },
+    {
+      "id": "vehicle-emissions",
+      "category": "사회",
+      "title": "대구의 5등급 차량 운행 제한, 언제 적용되나요?",
+      "policyTopic": "미세먼지가 심한 기간 배출가스 5등급 차량 운행 제한",
+      "summary": "대구시가 12월 1일부터 4개월 동안 배출가스 5등급 차량의 운행을 제한해요. 일부 긴급차와 장애인 표지 발급 차량 등은 단속에서 제외해요.",
+      "facts": [
+        {
+          "text": "단속 시간은 평일 오전 6시부터 오후 9시까지예요. 대구시는 22개 지점의 무인카메라를 활용한다고 밝혔어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103200053"
+        }
+      ],
+      "positions": [
+        {
+          "speaker": "대구시",
+          "text": "초미세먼지 농도가 높아지는 기간에 대기질을 개선하기 위한 조치라고 설명했어요.",
+          "sourceName": "연합뉴스",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103200053"
+        }
+      ],
+      "unknowns": [
+        {
+          "text": "제한 이후의 대기질 변화는 조치 시행 이후의 자료에서 확인해야 해요.",
+          "sources": [
+            {
+              "sourceName": "연합뉴스",
+              "sourceUrl": "https://www.yna.co.kr/view/AKR20261127103200053"
+            }
+          ]
+        }
+      ],
+      "reviewedAt": "2026-11-27",
+      "eventDate": "2026-12-01",
+      "eventLabel": "운행 제한 시작"
+    }
+  ]
 }
