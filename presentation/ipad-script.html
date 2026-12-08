@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>무색(MUSAEC) 아이패드 발표 대본 · 14 SPACE</title>
+<style>
+  :root {
+    --bg: #0c0e0e;
+    --card: #151818;
+    --border: #262b2a;
+    --ink: #f4f5f4;
+    --muted: #98a29f;
+    --accent: #3eb498;
+    --accent-bg: rgba(62, 180, 152, 0.16);
+    --space-bg: #00735d;
+    --space-ink: #ffffff;
+    --cue: #f0b86c;
+    --fs: 24px;
+  }
+  body.light {
+    --bg: #fafaf8;
+    --card: #ffffff;
+    --border: #d8d8d4;
+    --ink: #111313;
+    --muted: #59605e;
+    --accent: #00735d;
+    --accent-bg: #e6f2ee;
+    --space-bg: #00735d;
+    --space-ink: #ffffff;
+    --cue: #9a5b00;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    line-height: 1.72;
+    word-break: keep-all;
+    padding-bottom: 45vh;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 18px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+  .timer-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .timer {
+    font-variant-numeric: tabular-nums;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent);
+    min-width: 72px;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  button {
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--ink);
+    cursor: pointer;
+    min-height: 42px;
+  }
+  button.primary {
+    background: var(--space-bg);
+    border-color: var(--space-bg);
+    color: #fff;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .legend {
+    font-size: 15px;
+    color: var(--muted);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    line-height: 1.55;
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    transition: opacity .2s ease, border-color .2s ease;
+  }
+  .section.done {
+    opacity: 0.38;
+  }
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--accent);
+    letter-spacing: -0.01em;
+  }
+  .section-time {
+    font-size: 14px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .cue {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--cue);
+    margin: 2px 0 10px;
+  }
+  .script {
+    font-size: var(--fs);
+    margin: 0;
+  }
+  .script p {
+    margin: 0 0 14px;
+  }
+  .script p:last-child {
+    margin-bottom: 0;
+  }
+  .script strong {
+    color: var(--ink);
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+  }
+  .slash {
+    color: var(--muted);
+    font-weight: 400;
+    padding: 0 2px;
+  }
+  .space-bar {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: var(--space-bg);
+    color: var(--space-ink);
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .space-bar span:last-child {
+    font-size: 15px;
+    font-weight: 500;
+    opacity: 0.92;
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="timer-box">
+      <div class="timer" id="timer">00:00</div>
+      <button type="button" class="primary" id="btn-timer">▶ 시작</button>
+      <button type="button" id="btn-reset">↻</button>
+    </div>
+    <div class="controls">
+      <button type="button" id="btn-smaller">A-</button>
+      <button type="button" id="btn-larger">A+</button>
+      <button type="button" id="btn-theme">☀ 밝게</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="legend">
+      <strong>기호</strong> · <strong>:</strong> 장음 &nbsp;|&nbsp; <strong>/</strong> 짧은 숨 &nbsp;|&nbsp; <strong>//</strong> 1초 멈춤 &nbsp;|&nbsp; <strong>···</strong> 시선 모으기 &nbsp;|&nbsp; 카드 터치 시 읽은 구간 흐리게 표시
+    </div>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">01 · 표지 + QR</span><span class="section-time">0:00 – 0:25</span></div>
+      <div class="cue">[뉴스 시작하듯 또렷하게 시선 고정]</div>
+      <div class="script">
+        <p>여러분, <span class="slash">/</span> 먼저 질문 하나 드리겠습니다. ···<br><strong>자신의 정치 성:향에 대해 <span class="slash">/</span> 잘 알고 계십니까?</strong> ···</p>
+        <div class="cue">[톤 살짝 풀며 시선 환기 · 미소]</div>
+        <p>"나는 확실히 진보다", <span class="slash">/</span> 혹은 "나는 보수다" 하고 <span class="slash">/</span> 바로 답하실 수 있는 분 계실까요? <span class="slash">//</span><br>사실, <span class="slash">/</span> <strong>저도 저를 잘 모르겠습니다.</strong> ···</p>
+        <p>최근 총선 직전, <span class="slash">/</span> 저는 스스로를 중도라고 생각하였습니다. <span class="slash">//</span><br>그런데 정당 이:름을 가리고 <span class="slash">/</span> 정:책 내용만 읽어봤더니, <span class="slash">/</span> 평소 제 생각과는 전혀 다른 선택을 하고 있더군요. <span class="slash">//</span><br>이:름 대신 <strong>정:책</strong>으로 나를 확인하는 서비스, <span class="slash">/</span> <strong>무:색(MUSAEC)</strong> 입니다. <span class="slash">//</span></p>
+        <div class="cue">[오른쪽 QR 코드 가리키며]</div>
+        <p>화면 오른쪽에 <strong>QR 코드</strong>를 띄워두었습니다. <span class="slash">/</span> 발표 들으시면서 <span class="slash">/</span> 휴대폰으로 바로 접속해 직접 확인해 보셔도 좋습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #1</span><span>슬라이드 02로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">02 · 문제 &amp; 3대 원칙</span><span class="section-time">0:25 – 0:50</span></div>
+      <div class="script">
+        <p>왜 우리는 정:책을 읽기 전에 <span class="slash">/</span> 늘 흔들릴까요. <span class="slash">//</span><br>기사 제목보다 <strong>정당 이:름</strong>을 먼저 접하고, <span class="slash">/</span> 실제 공:약 이행 기록이나 공:약집은 <span class="slash">/</span> 기관마다 흩어져 있고, 잊혀지기 때문입니다. <span class="slash">//</span></p>
+        <div class="cue">[시선 환기]</div>
+        <p>우리 대학생들, <span class="slash">/</span> 리포트 쓸 때도 출처 없는 통계 갖다 쓰면 <span class="slash">/</span> 바로 감점 받잖아요. <span class="slash">//</span><br>정치 데이터도 똑같습니다. <span class="slash">//</span><br>그래서 무색의 원칙은 명확합니다. <span class="slash">/</span> <strong>판단은 사:람이 하되, <span class="slash">/</span> 근거는 원:문으로 하는 것입니다.</strong> <span class="slash">//</span><br>무색은 <strong>블라인드 정:책 스와이프</strong>, <span class="slash">/</span> <strong>중립 뉴스</strong>, <span class="slash">/</span> <strong>여론조사</strong> 세 가지 기능으로 구성되어 있습니다. <span class="slash">//</span><br>정당색을 지우고, <span class="slash">/</span> 실제 표결·공:약 데이터와 뉴스·여론 원:문을 함께 보여드리겠습니다. <span class="slash">//</span><br>백 번 설명드리는 것보다, <span class="slash">/</span> 지금부터 <strong>실제 앱 화면</strong>으로 바로 전해드리겠습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #2</span><span>슬라이드 03 진입 · STEP 1/8 즉시 진입</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 1/8 · 설문 없이 즉시 진입</span><span class="section-time">0:50 – 1:10</span></div>
+      <div class="cue">[시선 환기 · 첫 보유세 카드]</div>
+      <div class="script">
+        <p>먼저 한 가지만 짚고 가겠습니다. <span class="slash">/</span> 요즘 사이트 들어가자마자 "회원가입 하세요" 뜨면 <span class="slash">/</span> 다들 바로 창을 닫게 되지 않습니까? <span class="slash">//</span><br>무색은 회원가입도 없고, <span class="slash">/</span> 설문도 건너뛴 채 <span class="slash">/</span> <strong>첫 번째 질문 카드가 바로 보입니다.</strong> <span class="slash">//</span><br>정당 이:름도, <span class="slash">/</span> 정치인 얼굴도 없습니다. <span class="slash">/</span> 오직 <strong>찬성 시 효과 한 문장</strong>, <span class="slash">/</span> <strong>반대 측 입장 한 문장씩</strong>만 나란히 보여드립니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #3</span><span>STEP 2/8 · '보유세 뜻' 용어 풀이</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 2/8 · 용어 풀이</span><span class="section-time">1:10 – 1:25</span></div>
+      <div class="script">
+        <p>물론 보:유세나 금투세 같은 용어 <span class="slash">/</span> 정확히 설명하라고 하면 헷갈릴 때 많죠. <span class="slash">/</span> 이렇게 카드를 누르면 <span class="slash">/</span> <strong>용어 풀이</strong>가 바로 펼쳐지고, <span class="slash">/</span> 오른쪽 버튼으로 한국어 음성 읽어주기도 지원합니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #4</span><span>STEP 3/8 · 큰 글씨 125% 고대비</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 3/8 · 큰 글씨 125% 고대비</span><span class="section-time">1:25 – 1:40</span></div>
+      <div class="script">
+        <p>그리고 정치라는 주제 특성상 <span class="slash">/</span> 다양한 세대가 이 서비스를 이용할 수 있습니다. <span class="slash">//</span><br>따라서 부모님 세대나 저시력 이용자를 위해 <span class="slash">/</span> 상단 <strong>큰 글씨</strong>를 누르면 <span class="slash">/</span> 보시는 것처럼 125% 고대비와 2픽셀 테두리로 즉시 전환된다는 특징이 있습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #5</span><span>STEP 4/8 · 2번 금투세 카드</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 4/8 · 2번 금투세 카드</span><span class="section-time">1:40 – 1:55</span></div>
+      <div class="script">
+        <p>다음 카드로 넘어가면 <span class="slash">/</span> <strong>금융투자소득세</strong> 같은 핵심 쟁점 10장을 보고 선택을 하게 됩니다. <span class="slash">/</span> 모바일에서는 스와이프, <span class="slash">/</span> 노트북에서는 화살표 키만으로 <strong>1분 안에</strong> 끝낼 수 있습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #6</span><span>STEP 5/8 · 결과표 상단</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 5/8 · 결과표 상단</span><span class="section-time">1:55 – 2:10</span></div>
+      <div class="cue">[시선 환기 · 기대감]</div>
+      <div class="script">
+        <p>자, <span class="slash">/</span> 아까 "저도 저를 잘 모르겠습니다"라고 말씀드렸죠? <span class="slash">//</span><br>평소 성:향을 <strong>'잘 모름'</strong>으로 두고 10장을 골랐더니, <span class="slash">/</span> 이렇게 <strong>블라인드 선택 지표 60점</strong>과 <span class="slash">/</span> 제22대 총선(2024-04-10) 기준일 안내가 먼저 나오는군요. <span class="slash">//</span><br>이제 화면을 아래로 내려보겠습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #7</span><span>STEP 6/8 · 결과표 하단 스크롤 (표결·나침반)</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 6/8 · 결과표 하단 (표결 근거 &amp; 나침반)</span><span class="section-time">2:10 – 2:35</span></div>
+      <div class="script">
+        <p>여기가 무색의 진짜 차별점인데요. <span class="slash">//</span><br>왼쪽을 보시면 <span class="slash">/</span> 국회 의원 <strong>299명</strong>의 본회의 표결을 대조했습니다. <span class="slash">/</span> 시간상 더 많은 데이터를 받지 못했고, <span class="slash">/</span> 이 부분은 추후 디벨롭 시 보완할 예정입니다. <span class="slash">//</span><br>현재로서는 <strong>2건의 본회의 표결 데이터</strong>가 있고, <span class="slash">/</span> 아직 표본이 4건 미만이기 때문에 <span class="slash">/</span> 억지로 일치율을 계산하지 않고 <strong>'비교 근거 부족'</strong>이라고 솔직하게 밝힙니다. <span class="slash">//</span><br>그러면서도 내가 고른 카드와 실제 표결이 <strong>일치</strong>했는지 <strong>차이</strong>가 났는지, <span class="slash">/</span> <strong>국회 의안 원:문 링크</strong>까지 바로 열어볼 수 있고, <span class="slash">/</span> 오른쪽에는 <strong>5대 축 내 정책 나침반</strong>을 정리하여 보여드립니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #8</span><span>STEP 7/8 · 중립 뉴스 탭</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 7/8 · 중립 뉴스 탭</span><span class="section-time">2:35 – 2:52</span></div>
+      <div class="cue">[시선 환기]</div>
+      <div class="script">
+        <p>여기서 끝이 아닙니다. <span class="slash">/</span> 우리가 정치를 마주하는 건 <span class="slash">/</span> 투:표 날 하루만이 아니기 때문입니다. <span class="slash">//</span><br><strong>중립 뉴스 탭</strong>에서는 <span class="slash">/</span> 기사 원:문을 확인해 핵심 사실과 양측 입장을 정리해 보여줍니다. <span class="slash">//</span><br>그리고 기사 아래 버튼을 누르면, <span class="slash">/</span> 자극적인 뉴스 제목을 <span class="slash">/</span> 방금 보신 것처럼 <strong>정당 이:름을 뺀 찬반 한 문장 카드</strong>로 바로 바꿔 읽어볼 수 있습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #9</span><span>STEP 8/8 · 여론조사 경향 탭</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">03 · STEP 8/8 · 여론조사 경향 탭</span><span class="section-time">2:52 – 3:10</span></div>
+      <div class="script">
+        <p>마지막 <strong>여론조사 탭</strong>입니다. <span class="slash">//</span><br>중앙여심위 주간 원자료 <strong>1,600건</strong>을 <span class="slash">/</span> 여러 기관 수치를 임의로 평균 내지 않고 <span class="slash">/</span> 보시는 것처럼 <strong>개별 조사값과 ARS·면접 방식</strong> 그대로 투명하게 보여줍니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #10</span><span>자동으로 슬라이드 04로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">04 · 뉴스·여론 화면 요약</span><span class="section-time">3:10 – 3:22</span></div>
+      <div class="script">
+        <p>방금 보신 두 탭의 기준은 하나입니다. <span class="slash">/</span> <strong>AI가 지어내지 않고, 원:문과 조사 방식을 그대로 보여준다는 것입니다.</strong> <span class="slash">//</span><br>물론 외부 서버가 지연돼도 <span class="slash">/</span> 저장된 데이터로 끊김 없이 보여지도록 설계하였습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #11</span><span>슬라이드 05로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">05 · 뒷부분: 가볍게 보는 기술 구조</span><span class="section-time">3:22 – 3:50</span></div>
+      <div class="cue">[브리핑 톤으로 간결하게]</div>
+      <div class="script">
+        <p>그렇다면 방금 보신 앱은 <span class="slash">/</span> 뒤에서 어떻게 돌아가고 있을까요. <span class="slash">/</span> 어렵지 않게 <strong>딱 세 가지</strong>만 말씀드리겠습니다. <span class="slash">//</span><br>첫째, <span class="slash">/</span> 여러분이 고른 응답은 <span class="slash">/</span> 서버로 보내지 않고 <strong>내 폰과 브라우저 안에서 바로 계산</strong>합니다. <span class="slash">/</span> 덕분에 개인 응답은 서버에 <strong>단 한 건도</strong> 남지 않습니다. <span class="slash">//</span><br>둘째, <span class="slash">/</span> 뉴스는 <strong>15분마다</strong>, <span class="slash">/</span> 여론조사는 <strong>6시간마다</strong> 자동으로 최신 자료를 불러와 <span class="slash">/</span> 빠르면서도 최신 상태를 유지합니다. <span class="slash">//</span><br>셋째, <span class="slash">/</span> 혹시 외부 공공 서버가 잠깐 멈추더라도 <span class="slash">/</span> <strong>미리 백업해 둔 자료로 자동 전환</strong>되어 화면이 끊기지 않습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #12</span><span>슬라이드 06으로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">06 · 실제 연결된 공공 데이터</span><span class="section-time">3:50 – 4:05</span></div>
+      <div class="script">
+        <p>지금 보시는 수치는 <span class="slash">/</span> 실제 <strong>중앙선관위와 국회, 공개 뉴스 피드</strong>에서 받아온 데이터로, <span class="slash">//</span><br>여론조사 <strong>1,600건</strong>, <span class="slash">/</span> 244개 선거구 후보 <strong>1,161명</strong>, <span class="slash">/</span> 국회 의원 <strong>299명</strong>, <span class="slash">/</span> 15분 주기 실시간 뉴스 <strong>214건</strong>을 <span class="slash">/</span> 실시간으로 연결하였습니다. <span class="slash">//</span><br>정식 서비스 시에도 <span class="slash">/</span> 신속하게 뉴스를 정리해서 보여드릴 수 있도록 만들었습니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #13</span><span>슬라이드 07로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">07 · 무서버 운영 &amp; 확장</span><span class="section-time">4:05 – 4:15</span></div>
+      <div class="script">
+        <p>별도 DB 서버가 없는 무서버 구조라 <span class="slash">/</span> 운영에 부담이 없다는 장점도 있습니다. <span class="slash">//</span><br>추후 이 서비스를 디벨롭할 때는 <span class="slash">/</span> 앞으로 본회의 표결 데이터를 <strong>지속적으로 확충</strong>하고, <span class="slash">/</span> 다가올 선거와 교육감 공:약으로 같은 구조를 확장할 계획입니다.</p>
+      </div>
+      <div class="space-bar"><span>👉 SPACE #14</span><span>슬라이드 08 (마무리 + QR)로 이동</span></div>
+    </article>
+
+    <article class="section">
+      <div class="section-head"><span class="section-title">08 · 마무리 + QR</span><span class="section-time">4:15 – 4:30</span></div>
+      <div class="cue">[오프닝 질문 회수 · 2초 멈춤 후 인사]</div>
+      <div class="script">
+        <p>처음 드렸던 질문으로 돌아가 보겠습니다. ···<br><strong>"나는 나의 정치 성:향을 잘 알고 있는가."</strong> <span class="slash">//</span><br>아직 해커톤 프로토타입 단계이지만, <span class="slash">/</span> 관심 있으신 분들은 오른쪽 <strong>QR 코드</strong>로 가볍게 한 번 체험해 보셔도 좋겠습니다. <span class="slash">//</span></p>
+        <p><strong>중립적으로 나를 판단하고, <span class="slash">/</span> 중립적으로 세상을 바라보는 서비스, <span class="slash">/</span> 무:색(MUSAEC) 이었습니다.</strong> <span class="slash">/</span> 경청해 주셔서 감사합니다.</p>
+      </div>
+    </article>
+  </main>
+
+<script>
+(function(){
+  let fs = 24;
+  let sec = 0;
+  let running = false;
+  let timerId = null;
+  const timerEl = document.getElementById('timer');
+  const btnTimer = document.getElementById('btn-timer');
+  const btnReset = document.getElementById('btn-reset');
+  const btnTheme = document.getElementById('btn-theme');
+
+  function fmt(s){
+    return String(Math.floor(s/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0');
+  }
+  btnTimer.addEventListener('click', () => {
+    running = !running;
+    btnTimer.textContent = running ? '⏸ 정지' : '▶ 시작';
+    if(running){
+      timerId = setInterval(() => { sec++; timerEl.textContent = fmt(sec); }, 1000);
+    } else {
+      clearInterval(timerId);
+    }
+  });
+  btnReset.addEventListener('click', () => {
+    running = false;
+    clearInterval(timerId);
+    sec = 0;
+    timerEl.textContent = '00:00';
+    btnTimer.textContent = '▶ 시작';
+    document.querySelectorAll('.section.done').forEach(el => el.classList.remove('done'));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  document.getElementById('btn-smaller').addEventListener('click', () => {
+    fs = Math.max(18, fs - 2);
+    document.documentElement.style.setProperty('--fs', fs + 'px');
+  });
+  document.getElementById('btn-larger').addEventListener('click', () => {
+    fs = Math.min(36, fs + 2);
+    document.documentElement.style.setProperty('--fs', fs + 'px');
+  });
+  btnTheme.addEventListener('click', () => {
+    const isLight = document.body.classList.toggle('light');
+    btnTheme.textContent = isLight ? '🌙 어둡게' : '☀ 밝게';
+  });
+  document.querySelectorAll('.section').forEach(card => {
+    card.addEventListener('click', () => card.classList.toggle('done'));
+  });
+})();
+</script>
+</body>
+</html>

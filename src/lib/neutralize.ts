@@ -21,7 +21,44 @@ const cues: [RegExp, number][] = [
   [/수능|대학.?입시/, 11], [/의대|필수.?의료/, 12], [/수도권|지방.?이전/, 14], [/상속|증여/, 15], [/딥페이크|허위.?정보/, 16],
 ];
 
+const reviewedTopics: [RegExp, Omit<CustomNeutralCard, "mode">][] = [
+  [/수능.*(?:금속탐지|부정행위)|(?:금속탐지|스마트기기).*시험장/, {
+    category: "교육 · 시험",
+    question: "수능 시험장 입구에서 금속탐지 검사를 할까요?",
+    description: "시험 시작 전에 스마트기기 등 반입이 금지된 물품이 있는지 확인하는 방안입니다.",
+    pro: "숨겨서 들여오는 전자기기를 줄여 시험의 공정성을 높일 수 있습니다.",
+    con: "입장 시간이 길어지고 검사 장비와 인력을 추가로 배치해야 할 수 있습니다.",
+    jargonTerms: {},
+  }],
+  [/지역재투자|서민대출.*배점/, {
+    category: "경제 · 금융",
+    question: "은행의 지역재투자 평가에서 서민대출 배점을 높일까요?",
+    description: "은행의 지역 금융 지원을 평가할 때 서민대출 실적을 더 크게 반영하는 방안입니다.",
+    pro: "은행이 신용이 낮거나 소득이 적은 사람에게 대출을 공급할 유인이 늘 수 있습니다.",
+    con: "배점을 맞추는 데 평가가 치우치면 상환 여력과 다른 지역 금융 수요를 놓칠 수 있습니다.",
+    jargonTerms: { "지역재투자 평가": "금융회사가 지역에 자금을 공급하고 주민과 기업의 금융 이용을 지원한 실적을 살피는 제도입니다." },
+  }],
+  [/동맹.*(?:한반도|안보|현대화)|한미.*동맹/, {
+    category: "외교 · 안보",
+    question: "군사동맹의 역할을 한반도 밖 지역 안보로 확대할까요?",
+    description: "한반도 방위에 더해 주변 지역의 안보 문제에도 동맹 차원에서 대응하는 방안입니다.",
+    pro: "주변 지역의 위기에 공동 대응하고 협력 범위를 넓힐 수 있습니다.",
+    con: "주변국과의 긴장이 높아지거나 추가로 인력과 예산을 투입해야 할 수 있습니다.",
+    jargonTerms: {},
+  }],
+  [/배출가스.*운행\s*제한|미세먼지.*차량.*운행/, {
+    category: "환경 · 교통",
+    question: "미세먼지가 심한 기간에 배출가스 5등급 차량의 운행을 제한할까요?",
+    description: "배출가스가 많이 나오는 차량의 운행을 일정 기간 줄이는 방안입니다.",
+    pro: "대기오염 물질의 배출을 줄여 미세먼지가 심한 기간의 대기질을 개선할 수 있습니다.",
+    con: "차량을 바꾸기 어려운 사람이나 차량을 생업에 쓰는 사람의 이동 부담이 커질 수 있습니다.",
+    jargonTerms: {},
+  }],
+];
+
 export function fallbackNeutralize(topic: string): CustomNeutralCard {
+  const reviewed = reviewedTopics.find(([pattern]) => pattern.test(topic))?.[1];
+  if (reviewed) return { ...reviewed, mode: "LIBRARY" };
   const id = cues.find(([keyword]) => keyword.test(topic))?.[1];
   const found = policies.find(card => card.id === id);
   if (found) {

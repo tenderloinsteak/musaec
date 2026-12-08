@@ -1,4 +1,5 @@
 import candidateSnapshot from "./necCandidates2024.json";
+import areas2024 from "./constituencyAreas2024.json";
 
 export type ElectionCandidate = {
   sdName: string;
@@ -17,9 +18,10 @@ export const candidateElection = candidateSnapshot.election;
 export const candidateSourceUrl = candidateSnapshot.sourceUrl;
 export const candidates: ElectionCandidate[] = candidateSnapshot.candidates;
 
-export const constituencies = [...new Set(candidates.map(candidate =>
-  `${candidate.sdName} · ${candidate.sggName}`,
-))].sort((a, b) => a.localeCompare(b, "ko"));
+// 공직선거법 별표 1 (2024-03-08), 제22대 총선 선거구역표.
+export const constituencyAreaSourceUrl = "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=162424495&gubun=";
+export const constituencyAreas: Record<string, Record<string, readonly string[]>> = areas2024;
+export const candidateProvinces = Object.keys(constituencyAreas);
 
 export function candidatesForConstituency(constituency: string) {
   if (!constituency) return [];

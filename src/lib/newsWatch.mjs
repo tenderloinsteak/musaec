@@ -41,6 +41,20 @@ function articleUrl(raw, source) {
   }
 }
 
+function feedPreview(raw, title) {
+  const excerpt = load(raw, {}, false);
+  excerpt("script, style, template").remove();
+  const text = excerpt.root().text()
+    .replace(/^\s*\([^()]{1,40}=연합뉴스\)\s*[^=]{1,60}=\s*/u, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (text.length < 24 || text === title || /^\((?:단위|자료)/u.test(text)) return undefined;
+  const firstSentence = text.match(/^.*?[.!?。](?=\s|[가-힣A-Z]|$)/u)?.[0] ?? text;
+  const words = firstSentence.split(" ").slice(0, 11).join(" ");
+  const preview = words.slice(0, 82).replace(/[. …]+$/u, "");
+  return preview.length >= 24 ? `${preview}${preview.length < firstSentence.replace(/[. …]+$/u, "").length || /(?:\.\.|…)$/.test(firstSentence) ? "…" : "."}` : undefined;
+}
+
 async function parseFeed(xml, source) {
   const $ = load(xml, { xmlMode: true });
   const articles = $("item").toArray().slice(0, MAX_FEED_ITEMS).flatMap(item => {
@@ -52,7 +66,8 @@ async function parseFeed(xml, source) {
     const rawDate = node.find("pubDate").first().text().trim() || node.find("dc\\:date").first().text().trim();
     const parsedDate = Date.parse(rawDate);
     const publishedAt = Number.isFinite(parsedDate) ? new Date(parsedDate).toISOString() : null;
-    return [{ sourceId: source.id, sourceName: source.name, title, url, publishedAt, category: categoryFor(title) }];
+    const preview = feedPreview(node.find("description").first().text(), title);
+    return [{ sourceId: source.id, sourceName: source.name, title, url, publishedAt, category: categoryFor(title), preview }];
   });
   return Promise.all(articles.map(async article => ({ ...article, id: await stableHash(article.url, 20) })));
 }
@@ -91,10 +106,9 @@ function titleTokens(article) {
   return tokens;
 }
 
-function titleSimilarity(first, second) {
+function commonTitleTerms(first, second) {
   const left = titleTokens(first);
   const right = titleTokens(second);
-  if (!left.size || !right.size) return 0;
   const common = [];
   for (const leftToken of left) {
     const match = [...right].find(rightToken => leftToken === rightToken ||
@@ -102,6 +116,14 @@ function titleSimilarity(first, second) {
         (leftToken.includes(rightToken) || rightToken.includes(leftToken))));
     if (match && !common.includes(match)) common.push(match);
   }
+  return common;
+}
+
+function titleSimilarity(first, second) {
+  const left = titleTokens(first);
+  const right = titleTokens(second);
+  if (!left.size || !right.size) return 0;
+  const common = commonTitleTerms(first, second);
   const coverage = common.length / Math.min(left.size, right.size);
   const hasSpecificTerm = common.some(token => token.length >= 3 || /\d/.test(token));
   if (common.length >= 3 && coverage >= 0.28) return coverage;
@@ -129,6 +151,7 @@ async function buildStories(articles) {
     if (sourceCount < 2) return [];
     const title = grouped[0].title;
     const digest = grouped.map(article => article.id).sort().join(":");
+    const nextSource = grouped.find(article => article.sourceId !== grouped[0].sourceId);
     return [{
       digest,
       title,
@@ -136,6 +159,7 @@ async function buildStories(articles) {
       latestAt: grouped.find(article => article.publishedAt)?.publishedAt ?? null,
       sourceCount,
       articleCount: grouped.length,
+      comparisonTerms: nextSource ? commonTitleTerms(grouped[0], nextSource).slice(0, 5) : [],
       articles: grouped,
     }];
   });

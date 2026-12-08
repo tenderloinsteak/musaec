@@ -1,0 +1,45 @@
+.news-hero-briefs {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.news-story > .button {
+  margin-top: .4rem;
+}
+
+.news-story > h4,
+.news-section-heading h3 {
+  margin: .45rem 0 .3rem;
+}
+
+.news-reviewed-brief a + a {
+  margin-inline-start: .6rem;
+}
+
+.news-form,
+.news-update-panel {
+  margin-block-start: .7rem;
+}
+
+.news-feed-preview,
+.news-common-terms {
+  margin: .35rem 0 0;
+  color: var(--secondary);
+  font-size: .8rem;
+  line-height: 1.5;
+}
+
+.news-feed-preview strong {
+  margin-inline-end: .25rem;
+  color: var(--pine-dark);
+}
+
+.news-event-date {
+  margin: .3rem 0 0;
+  color: var(--secondary);
+  font-size: .8rem;
+}
+
+.news-pagination {
+  align-items: center;
+  justify-content: space-between;
+}

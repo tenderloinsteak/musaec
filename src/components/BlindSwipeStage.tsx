@@ -4,10 +4,11 @@ import { Check, EyeOff, HelpCircle, Minus, Undo2, X } from "lucide-react";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { answerLabels } from "@/data/policies";
 import type { CardCopy, PolicyCard, SwipeAnswer } from "@/types/musaec";
-import { SpeakButton } from "./AccessibilityContext";
+import { SpeakButton, useLanguage } from "./AccessibilityContext";
 
 export function VoteButtons({ onAnswer, selected }: { onAnswer: (answer: SwipeAnswer) => void; selected?: SwipeAnswer }) {
-  return <div className="vote-buttons" role="group" aria-label="정책 선택">
+  const { isEnglish } = useLanguage();
+  return <div className="vote-buttons" role="group" aria-label={isEnglish ? "Choose a policy response" : "정책 선택"}>
     {(["DISAGREE", "SKIP", "AGREE"] as const).map(answer => {
       const Icon = { DISAGREE: X, SKIP: Minus, AGREE: Check }[answer];
       return <button key={answer} className={`vote ${answer.toLowerCase()}`} type="button" onClick={() => onAnswer(answer)}
@@ -86,11 +87,11 @@ export function BlindSwipeStage({ card, index, total, onAnswer, undo, canUndo }:
     return () => window.removeEventListener("keydown", keydown);
   }, [canUndo, onAnswer, undo]);
 
+  const { isEnglish } = useLanguage();
   return <section className="swipe" aria-labelledby="main-title">
     <div className="swipe-heading">
       <div><div className="section-label"><EyeOff size={16} /> 정당·인물 블라인드</div>
-        <h1 id="main-title" tabIndex={-1}>{total === 10 ? "블라인드 선택" : "심화 정책 선택"}</h1></div>
-      <button type="button" className="button small" disabled={!canUndo} onClick={undo}><Undo2 size={17} /> 되돌리기</button>
+        <h1 id="main-title" tabIndex={-1}>{isEnglish ? (total === 10 ? "Blind choices" : "More policy choices") : (total === 10 ? "블라인드 선택" : "심화 정책 선택")}</h1></div>
     </div>
     <div className="deck-progress">
       <progress max={total} value={index} aria-label="정책 카드 진행" />
@@ -98,7 +99,9 @@ export function BlindSwipeStage({ card, index, total, onAnswer, undo, canUndo }:
     </div>
     <p className="sr-only" aria-live="polite">{index}번 카드. {card.question}</p>
     <SwipeCard key={card.id} id={`card-${card.id}`} card={card} count={index} onAnswer={onAnswer} />
+    <p className="vote-hint">{isEnglish ? "Tap a button or swipe the card left or right" : "아래 버튼을 누르거나 카드를 좌우로 밀어 선택하세요"}</p>
     <VoteButtons onAnswer={onAnswer} />
-    <div className="shortcuts"><span><kbd>←</kbd> 반대</span><span><kbd>↓</kbd> 잘 모름</span><span><kbd>→</kbd> 찬성</span><span><kbd>Z</kbd> 되돌리기</span></div>
+    <div className="swipe-actions"><button type="button" className="button quiet undo-button" disabled={!canUndo} onClick={undo}><Undo2 size={17} /> {isEnglish ? "Undo previous choice (Z)" : "이전 카드 되돌리기 (Z)"}</button></div>
+    <div className="shortcuts" aria-label={isEnglish ? "Keyboard shortcuts" : "키보드 단축키"}>{isEnglish ? "Keyboard: ← oppose · ↓ unsure · → support · Z undo" : "키보드: ← 반대 · ↓ 잘 모름 · → 찬성 · Z 되돌리기"}</div>
   </section>;
 }

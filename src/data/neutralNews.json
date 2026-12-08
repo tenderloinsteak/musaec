@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-27T06:22:35.862Z",
-  "generatedAt": "2026-11-27T06:22:35.862Z",
+  "checkedAt": "2026-11-27T06:38:53.597Z",
+  "generatedAt": "2026-11-27T06:38:53.597Z",
   "sources": [
     {
       "id": "yonhap",
@@ -18,6 +18,384 @@
     }
   ],
   "articles": [
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "외국환시세(11월27일·15:30 기준가)",
+      "url": "https://www.yna.co.kr/view/AKR20261127120100002",
+      "publishedAt": "2026-11-27T06:36:03.000Z",
+      "category": "기타",
+      "id": "ede3bef6ad4ddbf70374"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "테슬라·기아 빼고 전기차 세계판매 톱10 모두 중국산",
+      "url": "https://www.yna.co.kr/view/AKR20261127114400009",
+      "publishedAt": "2026-11-27T06:35:56.000Z",
+      "category": "국제",
+      "id": "874349ed54e373764457"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[표] 투자자별 매매동향(27일)",
+      "url": "https://www.yna.co.kr/view/AKR20261127120200008",
+      "publishedAt": "2026-11-27T06:35:21.000Z",
+      "category": "기타",
+      "id": "c95a0682daaf5af2d151"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "中당국, '증시 안정 의지' 강조…이례적 장중 발표에 지수 급등",
+      "url": "https://www.yna.co.kr/view/AKR20261127111800089",
+      "publishedAt": "2026-11-27T06:35:20.000Z",
+      "category": "경제",
+      "id": "689393403972226fe3dc"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "남양주시, 지금동 공동묘지 경관개선사업 착공",
+      "url": "https://www.yna.co.kr/view/AKR20261127119100060",
+      "publishedAt": "2026-11-27T06:35:02.000Z",
+      "category": "기타",
+      "id": "9b59bae9ac0dcb0a4b72"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "오세훈, '한강버스 허위사실 공표 의혹' 경찰 조사받아",
+      "url": "https://www.yna.co.kr/view/AKR20261127116300004",
+      "publishedAt": "2026-11-27T06:34:56.000Z",
+      "category": "사회",
+      "id": "d2a438f75a06a0be0409"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "강원교육청, 고교학점제 성과 공유·컨설팅 운영",
+      "url": "https://www.yna.co.kr/view/AKR20261127117700062",
+      "publishedAt": "2026-11-27T06:33:55.000Z",
+      "category": "사회",
+      "id": "eea6e415ad67192f29e9"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "무역협회, 무역의 날 기념 채용박람회…77개사 참가",
+      "url": "https://www.yna.co.kr/view/AKR20261127116500003",
+      "publishedAt": "2026-11-27T06:33:43.000Z",
+      "category": "기타",
+      "id": "3993180026f2c83bd661"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[속보] 코스피, 4.3% 급등한 4,915 마감…코스닥은 8.1% 껑충",
+      "url": "https://www.yna.co.kr/view/AKR20261127119400008",
+      "publishedAt": "2026-11-27T06:33:22.000Z",
+      "category": "기타",
+      "id": "bd9a26f26e74836def31"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[코스닥] 53.28p(8.13%) 오른 708.99(장종료)",
+      "url": "https://www.yna.co.kr/view/AKR20261127119300008",
+      "publishedAt": "2026-11-27T06:33:04.000Z",
+      "category": "기타",
+      "id": "237df101a54cab62a429"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "동국제강 오너 4세 장선익 사장 승진…경영부문장 맡는다",
+      "url": "https://www.yna.co.kr/view/AKR20261127113600003",
+      "publishedAt": "2026-11-27T06:32:57.000Z",
+      "category": "국제",
+      "id": "41bb1585f9cd7a335202"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "트럼프 이민단속에 미 학계 흔들…연구자들·유학생들 불안감",
+      "url": "https://www.yna.co.kr/view/AKR20261127116700009",
+      "publishedAt": "2026-11-27T06:32:34.000Z",
+      "category": "사회",
+      "id": "d42c893c511e7a981f1d"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[코스피] 204.47p(4.34%) 오른 4,915.68(장종료)",
+      "url": "https://www.yna.co.kr/view/AKR20261127118400008",
+      "publishedAt": "2026-11-27T06:31:14.000Z",
+      "category": "기타",
+      "id": "cfea7c59e82f36b51f2e"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[외환] 원/달러 환율 4.8원 내린 1,337.9원(15:30 기준가)",
+      "url": "https://www.yna.co.kr/view/AKR20261127118200002",
+      "publishedAt": "2026-11-27T06:31:11.000Z",
+      "category": "기타",
+      "id": "0ecae766d18bda348bff"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "여야, 교육위서 '수능·내신 부정행위 대책' 놓고 한목소리 질타(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261127077951001",
+      "publishedAt": "2026-11-27T06:30:20.000Z",
+      "category": "사회",
+      "id": "902179a3051e57682e6e"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "남북하나재단, 올해 '북향민 학생' 719명에 장학금",
+      "url": "https://www.yna.co.kr/view/AKR20261127116000504",
+      "publishedAt": "2026-11-27T06:30:18.000Z",
+      "category": "사회",
+      "id": "68fc97216d0e6f780f69"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "서울교육청 '서논술형 평가 AI' 울산·충북서도 사용",
+      "url": "https://www.yna.co.kr/view/AKR20261127106900530",
+      "publishedAt": "2026-11-27T06:29:09.000Z",
+      "category": "사회",
+      "id": "068d610573a928a90241"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "서해안고속도로 몽탄터널 인근서 연쇄 충돌…5명 중경상",
+      "url": "https://www.yna.co.kr/view/AKR20261127116600054",
+      "publishedAt": "2026-11-27T06:29:07.000Z",
+      "category": "기타",
+      "id": "b2c857645a7a12ccc8fa"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[IPO챗] AI활용 신약개발 이노보테라퓨틱스 \"글로벌 기술이전 기회 확대\"",
+      "url": "https://www.yna.co.kr/view/AKR20261127116400008",
+      "publishedAt": "2026-11-27T06:28:59.000Z",
+      "category": "기타",
+      "id": "4353da5daaaa721d8c3c"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "趙의장, 미래대응기금법 등 예산부수법안 49건 지정",
+      "url": "https://www.yna.co.kr/view/AKR20261127113200001",
+      "publishedAt": "2026-11-27T06:28:52.000Z",
+      "category": "정치",
+      "id": "2e8653bd7a8f564fb3fe"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[영상] 대함미사일 달고 시속 107㎞…인니, 자국산 무인수상정 인수",
+      "url": "https://www.yna.co.kr/view/AKR20261127113500704",
+      "publishedAt": "2026-11-27T06:27:16.000Z",
+      "category": "기타",
+      "id": "c1913d5f98dfe87e16f0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "과기한림원, 과학영재 30명에 일대일 석한 멘토링 제공",
+      "url": "https://www.yna.co.kr/view/AKR20261127112400017",
+      "publishedAt": "2026-11-27T06:26:38.000Z",
+      "category": "기타",
+      "id": "bee8b54e02535000d04a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "대구 수성구 20층짜리 아파트 14층서 불…\"큰불 잡아\"(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261127104351053",
+      "publishedAt": "2026-11-27T06:25:53.000Z",
+      "category": "기타",
+      "id": "7b675d48e6a9d4fc9aea"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "강금실 국정원장 후보자, 재산 2.6억 신고…中특별고문 경력도",
+      "url": "https://www.yna.co.kr/view/AKR20261127107300001",
+      "publishedAt": "2026-11-27T06:25:39.000Z",
+      "category": "기타",
+      "id": "f9a5265b9331cd7e9a3b"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "수요 몰린 의약품의 안정적 공급 챙긴다…민관 협력체계 구축",
+      "url": "https://www.yna.co.kr/view/AKR20261127029700017",
+      "publishedAt": "2026-11-27T06:25:32.000Z",
+      "category": "기타",
+      "id": "8edae83cb337ff24b561"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[영상] 손원일급 잠수함 2척 잇단 사고…해군 \"대비 태세 유지\"",
+      "url": "https://www.yna.co.kr/view/AKR20261127112800704",
+      "publishedAt": "2026-11-27T06:25:02.000Z",
+      "category": "사회",
+      "id": "c93182f68be83536278d"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "밀양시의회 인사청문특위, 밀양물산 대표이사 후보 '부적격'",
+      "url": "https://www.yna.co.kr/view/AKR20261127113700052",
+      "publishedAt": "2026-11-27T06:24:45.000Z",
+      "category": "기타",
+      "id": "fc3dd8fb2d4471b9ae97"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "BNK금융그룹, 자산관리 전문인력 육성 연수…실무역량 고도화",
+      "url": "https://www.yna.co.kr/view/AKR20261127115000051",
+      "publishedAt": "2026-11-27T06:24:28.000Z",
+      "category": "기타",
+      "id": "f3ef71b7fedea7d087e1"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "평택 통합 우승 이끈 김주아, 여자바둑리그 첫 MVP",
+      "url": "https://www.yna.co.kr/view/AKR20261127115800007",
+      "publishedAt": "2026-11-27T06:23:03.000Z",
+      "category": "기타",
+      "id": "86c25f3f3198b4513ec5"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "\"AI는 이미 아이들의 일상…디지털 환경 속 아동 보호 필요\"",
+      "url": "https://www.yna.co.kr/view/AKR20261127105400530",
+      "publishedAt": "2026-11-27T06:22:11.000Z",
+      "category": "사회",
+      "id": "dac67733c51eda504918"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[속보] 趙의장, 미래대응기금법 등 예산부수법안 49건 지정",
+      "url": "https://www.yna.co.kr/view/AKR20261127115200001",
+      "publishedAt": "2026-11-27T06:21:27.000Z",
+      "category": "정치",
+      "id": "c8885be983cfed3c3b14"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "울산·이랜드, K리그 3차 '팬 프렌들리 클럽상' 수상",
+      "url": "https://www.yna.co.kr/view/AKR20261127114800007",
+      "publishedAt": "2026-11-27T06:21:21.000Z",
+      "category": "기타",
+      "id": "92e7b9fe1d0ca0075cd9"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "추미애, 이광재 예결위원장 만나 국비 1조2천229억원 증액 요청",
+      "url": "https://www.yna.co.kr/view/AKR20261127112900061",
+      "publishedAt": "2026-11-27T06:20:50.000Z",
+      "category": "기타",
+      "id": "a46f74982182ff0b9e01"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "횡성군, '관광 500만 시대위원회' 출범…민관 협력 본격화",
+      "url": "https://www.yna.co.kr/view/AKR20261127114200062",
+      "publishedAt": "2026-11-27T06:20:49.000Z",
+      "category": "기타",
+      "id": "774419a7e7984f47a4b4"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "오도창 영양군수 \"내년 예산, 군민 삶과 미래 성장동력에 집중\"",
+      "url": "https://www.yna.co.kr/view/AKR20261127112100053",
+      "publishedAt": "2026-11-27T06:19:18.000Z",
+      "category": "경제",
+      "id": "1d8fe67833139fcb0656"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "유럽 항공업계 줄파산…전쟁 탓 연료비 급등에 직격탄",
+      "url": "https://www.yna.co.kr/view/AKR20261127113000009",
+      "publishedAt": "2026-11-27T06:18:21.000Z",
+      "category": "국제",
+      "id": "d40e2d6ca3fdad69c28f"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[속보] 공소청, '대장동 비리' 민간업자들 항소 기각 요청",
+      "url": "https://www.yna.co.kr/view/AKR20261127114100004",
+      "publishedAt": "2026-11-27T06:18:20.000Z",
+      "category": "기타",
+      "id": "58aa64d59fcd6ea75d17"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "제주도 민생경제·재난안전 조직 강화…공무원 42명 증원",
+      "url": "https://www.yna.co.kr/view/AKR20261127113100056",
+      "publishedAt": "2026-11-27T06:17:59.000Z",
+      "category": "경제",
+      "id": "8a219cb6882aa08d97aa"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[게시판] 신복위·서금원-해군본부, 군 장병 금융교육·컨설팅지원 맞손",
+      "url": "https://www.yna.co.kr/view/AKR20261127108300002",
+      "publishedAt": "2026-11-27T06:17:50.000Z",
+      "category": "사회",
+      "id": "6d9ad9a0149a9a25bd04"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "DJ센터 2전시장, 서남권에?…지역구 민원장 된 통합시 예산심사",
+      "url": "https://www.yna.co.kr/view/AKR20261127110500054",
+      "publishedAt": "2026-11-27T06:17:49.000Z",
+      "category": "경제",
+      "id": "b0397ce41efd1f8bf72e"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "美 뉴멕시코주서 임신한 수감자 탈주…교정 차량 몰고 도주",
+      "url": "https://www.yna.co.kr/view/AKR20261127110200009",
+      "publishedAt": "2026-11-27T06:17:27.000Z",
+      "category": "기타",
+      "id": "58f51785d4dae50eb3da"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "주병기 \"사상 최대 수출에도 공급망 파급효과 미미\"…상생 강조",
+      "url": "https://www.yna.co.kr/view/AKR20261127105000002",
+      "publishedAt": "2026-11-27T06:17:07.000Z",
+      "category": "경제",
+      "id": "4b0ed20fdf71bbd7b918"
+    },
     {
       "sourceId": "yonhap",
       "sourceName": "연합뉴스",
@@ -42,7 +420,7 @@
       "title": "전주생명과학고 학생들, 직접 재배한 쌀·김치 기탁",
       "url": "https://www.yna.co.kr/view/AKR20261127108400055",
       "publishedAt": "2026-11-27T06:12:49.000Z",
-      "category": "기타",
+      "category": "사회",
       "id": "348bcb28809c1eb7a8d6"
     },
     {
@@ -726,7 +1104,7 @@
       "title": "수능 부정행위 신고 300건 넘었다…\"확인되면 최소 1억 포상\"",
       "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233284",
       "publishedAt": "2026-11-27T04:44:00.000Z",
-      "category": "기타",
+      "category": "사회",
       "id": "e55f31642ca84e96e399"
     },
     {
@@ -843,7 +1221,7 @@
       "title": "작정하고 잡았더니…수능 'AI 부정행위' 3.6배 증가",
       "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233266",
       "publishedAt": "2026-11-27T02:02:00.000Z",
-      "category": "기타",
+      "category": "사회",
       "id": "eb1b9696fedb2090d378"
     },
     {
@@ -969,7 +1347,7 @@
           "title": "작정하고 잡았더니…수능 'AI 부정행위' 3.6배 증가",
           "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233266",
           "publishedAt": "2026-11-27T02:02:00.000Z",
-          "category": "기타",
+          "category": "사회",
           "id": "eb1b9696fedb2090d378"
         }
       ],

@@ -5,7 +5,7 @@ const outputPath = new URL("../src/data/neutralNews.json", import.meta.url);
 const previous = JSON.parse(await readFile(outputPath, "utf8"));
 const updated = await collectNews({ previous });
 const signature = value => JSON.stringify({
-  articles: value.articles.map(({ id, title, publishedAt }) => [id, title, publishedAt]),
+  articles: value.articles.map(({ id, title, publishedAt, preview }) => [id, title, publishedAt, preview]),
   sources: value.sources.map(({ id, ok, itemCount }) => [id, ok, itemCount]),
 });
 const lastArchivedAt = Date.parse(previous.checkedAt ?? "") || 0;
