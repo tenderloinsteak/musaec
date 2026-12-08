@@ -1,4 +1,4 @@
-export type OptionalProfile = Partial<Record<"gender" | "ageGroup" | "region" | "housing" | "income" | "constituency", string>>;
+export type OptionalProfile = Partial<Record<"gender" | "ageGroup" | "region" | "housing" | "income" | "constituencyProvince" | "constituencyArea" | "constituency", string>>;
 export type SelfStance = "PROGRESSIVE" | "MODERATE" | "CONSERVATIVE" | "UNSURE";
 export type UsualPartyInterest = "NONE" | "DPK" | "PPP" | "RKP" | "NRP" | "OTHER" | "PROGRESSIVE_PARTY";
 export type SwipeAnswer = "AGREE" | "SKIP" | "DISAGREE";
@@ -19,9 +19,9 @@ export type Snapshot = {
 export type Evidence = { cardId: number; answer: Exclude<SwipeAnswer, "SKIP">; title: string; detail: string; url: string; matches: boolean };
 export type LegislatorMatch = { legislator: Legislator; percent: number; compared: number; evidence: Evidence[] };
 export type PartyPledgeMatch = { party: string; percent: number | null; compared: number; evidence: Evidence[]; pledges: Pledge[] };
-export type PeerGroupComparison = { label: string; similarity: number; items: { cardId: number; support: number; oppose: number; choiceShare: number; date: string; source: string; url: string }[] };
+export type PeerGroupComparison = { label: string; similarity: number; items: { cardId: number; support: number; oppose: number; choiceShare: number; date: string; source: string; url: string; question: string }[] };
 export type BlindMatchResult = {
   scores: (number | null)[]; answered: number; archetype: string; headline: string; gap: number | null; partyGap: number | null;
   legislators: LegislatorMatch[]; parties: PartyPledgeMatch[]; peers: PeerGroupComparison[];
-  tradeOff: { strength: string; challenge: string } | null; shareText: string;
+  tradeOff: { cardId: number; pro: string; con: string } | null; shareText: string;
 };

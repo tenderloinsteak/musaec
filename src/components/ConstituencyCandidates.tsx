@@ -24,6 +24,7 @@ export function ConstituencyCandidates({ constituency, parties }: {
             <small>{scoreAvailable ? `정당 공약 ${party.compared}건` : "비교 가능한 공약 없음"}</small></div>
         </li>;
       })}</ol>}
-    <p className="fine">자료 기준일은 {candidateElection.date}예요. 점수는 소속 정당의 검토된 공약 항목에서 계산하며 후보 개인의 입장이나 현재 출마 여부를 뜻하지 않아요. <a href={candidateSourceUrl} target="_blank" rel="noreferrer">중앙선거관리위원회 원자료</a></p>
+    <p className="fine">자료 기준일은 {candidateElection.date}예요. 점수는 소속 정당의 검토된 공약 항목에서 계산하며 후보 개인의 입장이나 현재 출마 여부를 뜻하지 않아요. <a href={candidateSourceUrl} target="_blank" rel="noreferrer">중앙선거관리위원회 원자료 (새 창)</a></p>
+    <p className="fine">제22대 총선(2024) 참고 자료 · 보궐/차기 선거 공고 시 갱신</p>
   </section>;
 }

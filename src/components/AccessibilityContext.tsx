@@ -4,12 +4,15 @@ import { Volume2, VolumeX } from "lucide-react";
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
 
 type Accessibility = {
+  language: "ko" | "en"; setLanguage: (language: "ko" | "en") => void;
   large: boolean; setLarge: (value: boolean) => void;
   speaking: string | null; speak: (id: string, value: string) => void; stop: () => void;
 };
 const Context = createContext<Accessibility | null>(null);
 
 export function AccessibilityProvider({ children }: { children: ReactNode }) {
+  const [language, setLanguageState] = useState<"ko" | "en">("ko");
+  const setLanguage = useCallback((value: "ko" | "en") => { setLanguageState(value); localStorage.setItem("musaec-language", value); }, []);
   const [large, setLarge] = useState(false);
   const [speaking, setSpeaking] = useState<string | null>(null);
   const [announcement, setAnnouncement] = useState("");
@@ -46,9 +49,14 @@ export function AccessibilityProvider({ children }: { children: ReactNode }) {
     setSpeaking(id);
     window.speechSynthesis.speak(utterance);
   }
-  return <Context.Provider value={{ large, setLarge, speaking, speak, stop }}>
+  return <Context.Provider value={{ language, setLanguage, large, setLarge, speaking, speak, stop }}>
     {children}<span className="speech-status" role="status">{announcement}</span>
   </Context.Provider>;
+}
+
+export function useLanguage() {
+  const { language, setLanguage } = useAccessibility();
+  return { language, setLanguage, isEnglish: language === "en" };
 }
 
 export function useAccessibility() {

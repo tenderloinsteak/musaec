@@ -8,6 +8,7 @@ export type NewsArticle = {
   url: string;
   publishedAt: string | null;
   category: NewsCategory;
+  preview?: string;
 };
 
 export type NewsSourceStatus = {
@@ -26,6 +27,7 @@ export type NewsStory = {
   latestAt: string | null;
   sourceCount: number;
   articleCount: number;
+  comparisonTerms?: string[];
   articles: NewsArticle[];
 };
 
@@ -37,7 +39,11 @@ export type NewsSourcedPoint = {
 
 export type NewsEditorialBrief = {
   id: string;
-  articleIds: string[];
+  title: string;
+  category: NewsCategory;
+  policyTopic: string;
+  eventDate: string;
+  eventLabel: string;
   reviewedAt: string;
   summary: string;
   facts: NewsSourcedPoint[];
