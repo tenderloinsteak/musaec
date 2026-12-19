@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T14:32:22.591Z",
-  "generatedAt": "2026-12-19T14:32:22.591Z",
+  "checkedAt": "2026-12-19T18:43:52.993Z",
+  "generatedAt": "2026-12-19T18:43:52.993Z",
   "sources": [
     {
       "id": "yonhap",
@@ -18,6 +18,132 @@
     }
   ],
   "articles": [
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220002000091",
+      "publishedAt": "2026-12-19T18:28:45.000Z",
+      "category": "사회",
+      "id": "bfbe8542e44beb5bc1ac"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "아르헨서 뭉친 '못생긴 놈·착한 놈·나쁜 놈' 맨유 3총사",
+      "url": "https://www.yna.co.kr/view/AKR20261220001900009",
+      "publishedAt": "2026-12-19T18:22:42.000Z",
+      "category": "기타",
+      "id": "b8f5e0ba2f73f11f287f"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "\"美항공청, 일부 항공관제 AI로 대체 추진…관제사 비상시 개입\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220001800072",
+      "publishedAt": "2026-12-19T17:51:05.000Z",
+      "category": "기타",
+      "id": "507c9a93b6bdf1751694"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'젤렌스키 정적' 잘루즈니 대선 준비하나…주영대사 사임(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261219056351082",
+      "publishedAt": "2026-12-19T17:50:36.000Z",
+      "category": "기타",
+      "id": "9840f63d7effa653eb9d"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[르포] \"휴가 갈 돈도 없어 거리로\"…성탄방학 첫날 파리서 '생활비 시위'",
+      "url": "https://www.yna.co.kr/view/AKR20261220001700081",
+      "publishedAt": "2026-12-19T17:45:32.000Z",
+      "category": "기타",
+      "id": "8633628cd2ac3b246fdd"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "美, 日안보문서 개정에 \"미일동맹 강화에 긍정적 진전\" 환영",
+      "url": "https://www.yna.co.kr/view/AKR20261220001500071",
+      "publishedAt": "2026-12-19T16:43:10.000Z",
+      "category": "기타",
+      "id": "462f4ce99694ac4bf73e"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220001400079",
+      "publishedAt": "2026-12-19T16:40:26.000Z",
+      "category": "기타",
+      "id": "09f57d0757eb1ce5b3db"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'낙태권 판결문' 유출 수사 두고 美대법원·법무부 이례적 갈등",
+      "url": "https://www.yna.co.kr/view/AKR20261220000700072",
+      "publishedAt": "2026-12-19T16:12:11.000Z",
+      "category": "정치",
+      "id": "d87dfa7e418bb17150d2"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "멧돼지 수색 중 동료에 총격…광양서 엽사 1명 부상",
+      "url": "https://www.yna.co.kr/view/AKR20261220000300054",
+      "publishedAt": "2026-12-19T15:22:09.000Z",
+      "category": "기타",
+      "id": "ea7378bf6c9faed7af89"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "[알림] 연합뉴스 콘텐츠 저작권 고지",
+      "url": "https://www.yna.co.kr/view/AKR20261220000100011",
+      "publishedAt": "2026-12-19T15:00:01.000Z",
+      "category": "기타",
+      "id": "86b8da0434401a002f60"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+      "url": "https://www.yna.co.kr/view/AKR20261219061800007",
+      "publishedAt": "2026-12-19T14:51:16.000Z",
+      "category": "기타",
+      "id": "569445d416b34219f66e"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "밀레이, 트럼프와 회동 불발…美 사흘 더 머물렀지만 빈손 귀국",
+      "url": "https://www.yna.co.kr/view/AKR20261219061500009",
+      "publishedAt": "2026-12-19T14:47:26.000Z",
+      "category": "국제",
+      "id": "7d0ee5ac59627584b3b3"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+      "url": "https://www.yna.co.kr/view/AKR20261219061100009",
+      "publishedAt": "2026-12-19T14:36:46.000Z",
+      "category": "정치",
+      "id": "13a0048adcbc0d81c469"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "베를린 성탄마켓 테러 모의 IS 추종자 체포",
+      "url": "https://www.yna.co.kr/view/AKR20261219061700082",
+      "publishedAt": "2026-12-19T14:35:36.000Z",
+      "category": "기타",
+      "id": "5a8983545b917db7f8d2"
+    },
     {
       "sourceId": "yonhap",
       "sourceName": "연합뉴스",
@@ -237,7 +363,7 @@
     {
       "sourceId": "yonhap",
       "sourceName": "연합뉴스",
-      "title": "호르무즈 선박 또 기뢰 충돌?…\"이란 주장, 근거 희박\"",
+      "title": "\"호르무즈 선박 피폭, 기뢰라는 이란 주장 근거 희박\"",
       "url": "https://www.yna.co.kr/view/AKR20261219057300079",
       "publishedAt": "2026-12-19T10:11:39.000Z",
       "category": "기타",
@@ -2051,132 +2177,6 @@
       "publishedAt": "2026-12-19T01:03:45.000Z",
       "category": "기타",
       "id": "5605550ac2f6eb3d3ad8"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "10년간 학대하며 \"엄마만 믿어\" 가스라이팅…항소심도 실형",
-      "url": "https://www.yna.co.kr/view/AKR20261219028000062",
-      "publishedAt": "2026-12-19T01:03:02.000Z",
-      "category": "기타",
-      "id": "79afc200caa95df73b10"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "韓총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
-      "url": "https://www.yna.co.kr/view/AKR20261219028800001",
-      "publishedAt": "2026-12-19T01:02:06.000Z",
-      "category": "기타",
-      "id": "edd08af7d30d09bb256a"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "설원에서 쌓는 특별한 추억…춘천서 19∼20일 2차 스키캠프",
-      "url": "https://www.yna.co.kr/view/AKR20261218145000062",
-      "publishedAt": "2026-12-19T01:01:02.000Z",
-      "category": "기타",
-      "id": "fed8da05f9dda100fe9d"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "K콘텐츠 화려한 성과 뒤엔…제작·유통 생태계 '외화내빈'",
-      "url": "https://www.yna.co.kr/view/AKR20261217124500017",
-      "publishedAt": "2026-12-19T01:01:01.000Z",
-      "category": "기타",
-      "id": "0738cf7d8f9c6387913b"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[바이오사이언스] 바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기",
-      "url": "https://www.yna.co.kr/view/AKR20261218120000017",
-      "publishedAt": "2026-12-19T01:00:03.000Z",
-      "category": "경제",
-      "id": "98d9789b81c1850501f5"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[내주날씨] 주 초반 춥다가 중반 소폭 올라…성탄절 오후 다시 한파",
-      "url": "https://www.yna.co.kr/view/AKR20261219026000530",
-      "publishedAt": "2026-12-19T01:00:02.000Z",
-      "category": "기타",
-      "id": "3405ce1358fe44e68bf0"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[전국 주요 신문 톱뉴스](19일 조간)",
-      "url": "https://www.yna.co.kr/view/AKR20261219025800011",
-      "publishedAt": "2026-12-19T01:00:01.000Z",
-      "category": "기타",
-      "id": "931f094f7e040a82e6f6"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[주요 신문 사설](19일 조간)",
-      "url": "https://www.yna.co.kr/view/AKR20261219025900011",
-      "publishedAt": "2026-12-19T01:00:00.000Z",
-      "category": "기타",
-      "id": "70f1b3ca20be55cfd6e7"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
-      "url": "https://www.yna.co.kr/view/AKR20261219027400004",
-      "publishedAt": "2026-12-19T00:56:45.000Z",
-      "category": "기타",
-      "id": "b1b89ebb7a83db5cc722"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "'팬 폭력 사태' 마르세유, 유로파리그 무관중 개최 등 중징계",
-      "url": "https://www.yna.co.kr/view/AKR20261219027800007",
-      "publishedAt": "2026-12-19T00:51:34.000Z",
-      "category": "기타",
-      "id": "8df3f8ad4a8259e814a3"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "AI 투자 붐에 유탄…퀄컴, 글로벌 인력감축 공식화",
-      "url": "https://www.yna.co.kr/view/AKR20261219027500009",
-      "publishedAt": "2026-12-19T00:48:46.000Z",
-      "category": "기타",
-      "id": "5347b1f58f5edc429e34"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "대전 숙박시설에 불…소방 \"응급 5명 포함 20여명 환자 분류 중\"",
-      "url": "https://www.yna.co.kr/view/AKR20261219027700063",
-      "publishedAt": "2026-12-19T00:47:07.000Z",
-      "category": "기타",
-      "id": "982aa701ba270f4d060e"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-      "url": "https://www.yna.co.kr/view/AKR20261219027300009",
-      "publishedAt": "2026-12-19T00:43:51.000Z",
-      "category": "기타",
-      "id": "6f5dae815bbab3e41634"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
-      "url": "https://www.yna.co.kr/view/AKR20261219023900003",
-      "publishedAt": "2026-12-19T00:43:37.000Z",
-      "category": "국제",
-      "id": "d85424700c92a423e6dc"
     }
   ],
   "stories": [
@@ -2751,7 +2751,7 @@
       "category": "기타",
       "latestAt": "2026-12-19T01:59:00.000Z",
       "sourceCount": 2,
-      "articleCount": 5,
+      "articleCount": 4,
       "articles": [
         {
           "sourceId": "mbn",
@@ -2788,46 +2788,9 @@
           "publishedAt": "2026-12-19T01:03:45.000Z",
           "category": "기타",
           "id": "5605550ac2f6eb3d3ad8"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "韓총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
-          "url": "https://www.yna.co.kr/view/AKR20261219028800001",
-          "publishedAt": "2026-12-19T01:02:06.000Z",
-          "category": "기타",
-          "id": "edd08af7d30d09bb256a"
         }
       ],
-      "id": "6438f4efd5e28d"
-    },
-    {
-      "title": "20대 담뱃불에 7명 중경상…심정지 20대 여성 끝내 숨져",
-      "category": "기타",
-      "latestAt": "2026-12-19T01:34:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "20대 담뱃불에 7명 중경상…심정지 20대 여성 끝내 숨져",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237207",
-          "publishedAt": "2026-12-19T01:34:00.000Z",
-          "category": "기타",
-          "id": "b60c0f3f2b7827f596af"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
-          "url": "https://www.yna.co.kr/view/AKR20261219027400004",
-          "publishedAt": "2026-12-19T00:56:45.000Z",
-          "category": "기타",
-          "id": "b1b89ebb7a83db5cc722"
-        }
-      ],
-      "id": "a22614cd9925d9"
+      "id": "018d652025c018"
     }
   ]
 }
