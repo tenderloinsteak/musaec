@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-20T17:10:07.470Z",
-  "generatedAt": "2026-12-20T17:10:07.470Z",
+  "checkedAt": "2026-12-20T20:41:43.028Z",
+  "generatedAt": "2026-12-20T20:41:43.028Z",
   "sources": [
     {
       "id": "yonhap",
@@ -18,6 +18,105 @@
     }
   ],
   "articles": [
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "초유의 대법원장 탄핵심판 본안심리 시작…법관대표 임시회의",
+      "url": "https://www.yna.co.kr/view/AKR20261219049300004",
+      "publishedAt": "2026-12-20T20:30:01.000Z",
+      "category": "정치",
+      "id": "b69955602e9111bf553a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "전국 아침 추위 이어져…곳곳에 비·눈 소식",
+      "url": "https://www.yna.co.kr/view/AKR20261221003100034",
+      "publishedAt": "2026-12-20T20:23:43.000Z",
+      "category": "기타",
+      "id": "73488562c7e9cfd052fd"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "정점식, 개혁신당과 청와대앞 회견·시위…국힘, 오후 의원총회",
+      "url": "https://www.yna.co.kr/view/AKR20261220043800001",
+      "publishedAt": "2026-12-20T20:00:04.000Z",
+      "category": "정치",
+      "id": "f28e973e446839776232"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "與윤리심판원, 오늘 '당원권 정지 2년' 최민희 재심",
+      "url": "https://www.yna.co.kr/view/AKR20261220045400001",
+      "publishedAt": "2026-12-20T20:00:03.000Z",
+      "category": "기타",
+      "id": "33150a14c69520dcf22a"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'사드 기밀유출' 文안보라인 오늘 1심 선고…공소청 실형 구형",
+      "url": "https://www.yna.co.kr/view/AKR20261220041100004",
+      "publishedAt": "2026-12-20T20:00:00.000Z",
+      "category": "기타",
+      "id": "8eff71b276e82f4321c7"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "美정치권, 러트닉 향해 '초당적' 비판…일각선 사임 요구도",
+      "url": "https://www.yna.co.kr/view/AKR20261221003000071",
+      "publishedAt": "2026-12-20T19:57:03.000Z",
+      "category": "정치",
+      "id": "38f190513c16d6c731d0"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "佛외무, 이스라엘 방문…레바논 철군 촉구·정착촌 확장 비판",
+      "url": "https://www.yna.co.kr/view/AKR20261221002600099",
+      "publishedAt": "2026-12-20T19:33:36.000Z",
+      "category": "기타",
+      "id": "2bb17008c980ffac0a35"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+      "url": "https://www.yna.co.kr/view/AKR20261221002500075",
+      "publishedAt": "2026-12-20T19:27:36.000Z",
+      "category": "기타",
+      "id": "235ca33ea658df71999f"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
+      "url": "https://www.yna.co.kr/view/AKR20261221001900071",
+      "publishedAt": "2026-12-20T19:10:03.000Z",
+      "category": "경제",
+      "id": "be375226d2d79fffa997"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "프랑스 대선 날짜 변경되나…내무장관 \"며칠 내 결정\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221001800081",
+      "publishedAt": "2026-12-20T18:04:49.000Z",
+      "category": "정치",
+      "id": "ea00e39abcbc63c63967"
+    },
+    {
+      "sourceId": "yonhap",
+      "sourceName": "연합뉴스",
+      "title": "'무장해제' 반발 헤즈볼라 반정부 시위 중 총격…최소 2명 사망",
+      "url": "https://www.yna.co.kr/view/AKR20261221001600079",
+      "publishedAt": "2026-12-20T17:12:03.000Z",
+      "category": "정치",
+      "id": "620181a4631e95f39823"
+    },
     {
       "sourceId": "yonhap",
       "sourceName": "연합뉴스",
@@ -2078,105 +2177,6 @@
       "publishedAt": "2026-12-20T00:00:12.000Z",
       "category": "기타",
       "id": "64adc6ddede02a6e5fc3"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-      "url": "https://www.yna.co.kr/view/AKR20261217001100002",
-      "publishedAt": "2026-12-20T00:00:11.000Z",
-      "category": "기타",
-      "id": "3399cdd24ca9383f7bf3"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
-      "url": "https://www.yna.co.kr/view/AKR20261217000500002",
-      "publishedAt": "2026-12-20T00:00:11.000Z",
-      "category": "기타",
-      "id": "16f3a15d5f53da3ad3ea"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "청남대서 '성탄·송년 맞이' 겨울 음악회 즐기세요",
-      "url": "https://www.yna.co.kr/view/AKR20261219050300064",
-      "publishedAt": "2026-12-20T00:00:10.000Z",
-      "category": "기타",
-      "id": "9df899f47a171cae855f"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "경남교육청, 내년부터 초등 통학버스 읍·면에서 동까지 확대",
-      "url": "https://www.yna.co.kr/view/AKR20261218058200052",
-      "publishedAt": "2026-12-20T00:00:09.000Z",
-      "category": "사회",
-      "id": "8b79492fa2af2bd24de8"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "남편 잃은 여성 조문한다며 찾아가 성폭행 시도 남성 집행유예",
-      "url": "https://www.yna.co.kr/view/AKR20261218063300051",
-      "publishedAt": "2026-12-20T00:00:07.000Z",
-      "category": "기타",
-      "id": "fd56a959f7b01d6f60a4"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "내년 상반기 세종 이전 5개기관 대상 첫 정착지원 설명회 연다",
-      "url": "https://www.yna.co.kr/view/AKR20261218165600063",
-      "publishedAt": "2026-12-20T00:00:05.000Z",
-      "category": "기타",
-      "id": "2ce1e610c9cfeb6bfe72"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
-      "url": "https://www.yna.co.kr/view/AKR20261218174000002",
-      "publishedAt": "2026-12-20T00:00:04.000Z",
-      "category": "경제",
-      "id": "ea66a3a0505b49ae33cc"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "햇빛이음학교, 전국으로 확산…학교 전력사용량 20% 태양광 대체",
-      "url": "https://www.yna.co.kr/view/AKR20261218153900530",
-      "publishedAt": "2026-12-20T00:00:04.000Z",
-      "category": "사회",
-      "id": "5bdf165f50385df01e62"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "서울교육청·LH, 강서구 옛 공항고 부지 '주교복합' 추진 협약",
-      "url": "https://www.yna.co.kr/view/AKR20261218161800530",
-      "publishedAt": "2026-12-20T00:00:03.000Z",
-      "category": "사회",
-      "id": "872975a215b22a1c70a0"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "본궤도 못 오른 조희대 탄핵심판…헌재 신속 심리 가능할까",
-      "url": "https://www.yna.co.kr/view/AKR20261218168400004",
-      "publishedAt": "2026-12-20T00:00:02.000Z",
-      "category": "기타",
-      "id": "3ecbf0e703a95ed55a39"
-    },
-    {
-      "sourceId": "yonhap",
-      "sourceName": "연합뉴스",
-      "title": "부모 신청으로 뒤늦게 美시민권 얻었다면…법원 \"국적 상실\"",
-      "url": "https://www.yna.co.kr/view/AKR20261219059700004",
-      "publishedAt": "2026-12-20T00:00:01.000Z",
-      "category": "정치",
-      "id": "69a3522964367d19dffb"
     }
   ],
   "stories": [
@@ -2614,34 +2614,6 @@
         }
       ],
       "id": "40eb92472d04d1"
-    },
-    {
-      "title": "남편상 조문 가서 망인 아내 성폭행 시도한 남성…징역형 집행유예",
-      "category": "기타",
-      "latestAt": "2026-12-20T00:33:00.000Z",
-      "sourceCount": 2,
-      "articleCount": 2,
-      "articles": [
-        {
-          "sourceId": "mbn",
-          "sourceName": "MBN",
-          "title": "남편상 조문 가서 망인 아내 성폭행 시도한 남성…징역형 집행유예",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237290",
-          "publishedAt": "2026-12-20T00:33:00.000Z",
-          "category": "기타",
-          "id": "8858f065b4fdc8785efc"
-        },
-        {
-          "sourceId": "yonhap",
-          "sourceName": "연합뉴스",
-          "title": "남편 잃은 여성 조문한다며 찾아가 성폭행 시도 남성 집행유예",
-          "url": "https://www.yna.co.kr/view/AKR20261218063300051",
-          "publishedAt": "2026-12-20T00:00:07.000Z",
-          "category": "기타",
-          "id": "fd56a959f7b01d6f60a4"
-        }
-      ],
-      "id": "c3ce224cf676ab"
     }
   ]
 }
